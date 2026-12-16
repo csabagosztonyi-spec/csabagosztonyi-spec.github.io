@@ -70,9 +70,9 @@ footer{font-size:14px}
 
 /* Two types: click-through photo carousels */
 #profile .carousel{position:relative;margin:0 0 1.6rem}
-#profile .carousel .track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;outline:none}
-#profile .carousel .track::-webkit-scrollbar{display:none}
-#profile .carousel .track:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+#profile .carousel .ctrack{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;outline:none}
+#profile .carousel .ctrack::-webkit-scrollbar{display:none}
+#profile .carousel .ctrack:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 #profile .carousel .slide{flex:0 0 100%;scroll-snap-align:start;margin:0;min-width:0}
 #profile .carousel .slide img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;cursor:pointer;background:#151515}
 #profile .carousel .slide img.dark{filter:brightness(1.35)}
@@ -83,4 +83,4 @@ footer{font-size:14px}
 .cnav button:before{content:"";width:8px;height:8px;border:solid currentColor;border-width:1px 1px 0 0;transform:translateX(-2px) rotate(45deg)}
 .cnav .cprev:before{transform:translateX(2px) rotate(-135deg)}
 .cnav output{font:13px Arial,sans-serif;color:#fff;min-width:3.4em;text-align:center;font-variant-numeric:tabular-nums}
-@media(prefers-reduced-motion:reduce){#profile .carousel .track{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){#profile .carousel .ctrack{scroll-behavior:auto}}
