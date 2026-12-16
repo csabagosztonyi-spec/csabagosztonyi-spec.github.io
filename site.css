@@ -86,3 +86,11 @@ footer{font-size:14px}
 @media(prefers-reduced-motion:reduce){#profile .carousel .ctrack{scroll-behavior:auto}}
 #profile .carousel .slide video{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:#000}
 .screenBox video{display:block;width:100%;height:100%;background:#000}
+
+/* Less is more: collapsed blocks */
+#photos .stillsMore,#stage .stageMore{margin-top:clamp(40px,5vw,72px)}
+#photos .stillsMore[open] #stills{margin-top:2rem}
+.archive>summary{list-style-position:inside}
+#stage .stageLead{max-width:48em}
+#stage .stageLead blockquote{margin-top:0}
+#stage .stageMore .feature:first-of-type{margin-top:2.5rem}
