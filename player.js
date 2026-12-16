@@ -5,6 +5,7 @@ const external = cinema.querySelector('a');
 const backup = cinema.querySelector('.backup');
 const format = link => {
   const u = new URL(link.href);
+  if (/\.mp4$/i.test(u.pathname)) return ['Video', u.href];
   if (u.hostname === 'www.youtube.com') {
     const offset = parseInt(u.searchParams.get('t'),10)||0;
     return ['YouTube','https://www.youtube.com/embed/'+u.searchParams.get('v')+'?playsinline=1&autoplay=1&rel=0&start='+offset];
@@ -52,6 +53,8 @@ entries.forEach(link=>{
     cinema.classList.toggle('vertical',platform==='TikTok');
     cinema.classList.toggle('instagram',platform==='Instagram');
     if(platform==='Instagram'){cinema.showModal();showInstagram(url);return}
+    external.hidden=platform==='Video';
+    if(platform==='Video'){const v=document.createElement('video');v.src=url;v.controls=true;v.autoplay=true;v.playsInline=true;screenBox.replaceChildren(v);cinema.showModal();return}
     const frame=document.createElement('iframe');
     frame.title=title;
     frame.allow='autoplay; fullscreen; picture-in-picture; encrypted-media';
