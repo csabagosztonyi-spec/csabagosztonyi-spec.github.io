@@ -29,7 +29,7 @@
 /* Two types */
 #profile .types2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,96px)}
 #profile .type figure{margin:0 0 1.6rem}
-#profile .type img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+#profile .type img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
 #profile .type:first-child img{object-position:60% 30%}
 #profile .type:last-child img{object-position:50% 14%}
 #profile .type figcaption,#profile .type figcaption a{font:13px Arial;color:#a8a49c;margin-top:8px}
@@ -64,3 +64,6 @@
 .contactLinks{display:flex;flex-wrap:wrap;align-items:center;gap:16px 30px;font-size:16px}
 .contactLinks a:not(.imdb):not(.port){color:var(--gold);border-bottom:1px solid;padding:6px 0}
 footer{font-size:14px}
+/* Fade the bottom of the colour portrait so the cut at the shirt does not show */
+#top img.photo.headColour{-webkit-mask-image:linear-gradient(90deg,transparent,#000 16%),linear-gradient(#000 78%,transparent);mask-image:linear-gradient(90deg,transparent,#000 16%),linear-gradient(#000 78%,transparent);-webkit-mask-composite:source-in;mask-composite:intersect}
+@media(max-width:760px){#top img.photo.headColour{-webkit-mask-image:linear-gradient(#000 75%,transparent);mask-image:linear-gradient(#000 75%,transparent)}}
