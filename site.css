@@ -66,4 +66,4 @@
 footer{font-size:14px}
 /* Fade the bottom of the colour portrait so the cut at the shirt does not show */
 #top img.photo.headColour{-webkit-mask-image:linear-gradient(90deg,transparent,#000 16%),linear-gradient(#000 78%,transparent);mask-image:linear-gradient(90deg,transparent,#000 16%),linear-gradient(#000 78%,transparent);-webkit-mask-composite:source-in;mask-composite:intersect}
-@media(max-width:760px){#top img.photo.headColour{-webkit-mask-image:linear-gradient(#000 75%,transparent);mask-image:linear-gradient(#000 75%,transparent)}}
+@media(max-width:760px){#top img.photo.headColour{-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent),linear-gradient(#000 75%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent),linear-gradient(#000 75%,transparent)}}
