@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://csabagosztonyi-spec.github.io/sitemap.xml
+Sitemap: https://csabagosztonyi.com/sitemap.xml
