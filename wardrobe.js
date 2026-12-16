@@ -19,7 +19,10 @@ async function decryptSizes(password){
      const data=await decryptSizes(code);
      if(current!==revision||!panel.open)return;
      list.innerHTML=data;
-     list.querySelectorAll('[data-en]').forEach(el=>{el.dataset.hu=el.textContent;if(document.documentElement.lang==='en')el.textContent=el.dataset.en});
+     const inch=t=>t.replace(/(\d+(?:[.,]\d+)?)\s*cm\b/g,(m,v)=>{const i=Math.round(parseFloat(v.replace(',','.'))/2.54*2)/2;return i+' in ('+m+')'});
+     list.querySelectorAll('[data-en]').forEach(el=>{el.dataset.hu=el.textContent;el.dataset.en=inch(el.dataset.en)});
+     list.querySelectorAll('dt,dd').forEach(el=>{if(!el.dataset.en&&/\d\s*cm\b/.test(el.textContent)){el.dataset.hu=el.textContent;el.dataset.en=inch(el.textContent)}});
+     list.querySelectorAll('[data-en]').forEach(el=>{if(document.documentElement.lang==='en')el.textContent=el.dataset.en});
      form.hidden=true;result.hidden=false;timer=setTimeout(lock,300000);
    }catch{
      if(current===revision)notice.textContent=document.documentElement.lang==='en'?'Unable to unlock. Check the password.':'Nem sikerült megnyitni. Ellenőrizd a jelszót.';

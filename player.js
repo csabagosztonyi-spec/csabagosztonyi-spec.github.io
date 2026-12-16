@@ -11,8 +11,6 @@ const format = link => {
   }
   if (u.hostname === 'www.tiktok.com')
     return ['TikTok','https://www.tiktok.com/player/v1/'+u.pathname.split('/').pop()+'?autoplay=1&rel=0'];
-  if (u.hostname==='www.instagram.com' && /^\/(tv|p|reel)\/[\w-]+/.test(u.pathname))
-    return ['Instagram','https://www.instagram.com/p/'+u.pathname.split('/')[2]+'/'];
   if(u.hostname==='vimeo.com'){
     const [,id,hash]=u.pathname.split('/');
     return ['Vimeo','https://player.vimeo.com/video/'+id+'?'+(hash?'h='+hash+'&':'')+'autoplay=1&playsinline=1&dnt=1'];
