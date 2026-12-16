@@ -12,12 +12,32 @@ const format = link => {
   if (u.hostname === 'www.tiktok.com')
     return ['TikTok','https://www.tiktok.com/player/v1/'+u.pathname.split('/').pop()+'?autoplay=1&rel=0'];
   if (u.hostname==='www.instagram.com' && /^\/(tv|p|reel)\/[\w-]+/.test(u.pathname))
-    return ['Instagram','https://www.instagram.com/p/'+u.pathname.split('/')[2]+'/embed/'];
+    return ['Instagram','https://www.instagram.com/p/'+u.pathname.split('/')[2]+'/'];
   if(u.hostname==='vimeo.com'){
     const [,id,hash]=u.pathname.split('/');
     return ['Vimeo','https://player.vimeo.com/video/'+id+'?'+(hash?'h='+hash+'&':'')+'autoplay=1&playsinline=1&dnt=1'];
   }
 };
+let instagramScript;
+function showInstagram(url){
+ const block=document.createElement('blockquote');
+ block.className='instagram-media';
+ block.dataset.instgrmPermalink=url;
+ block.dataset.instgrmVersion='14';
+ const link=document.createElement('a');
+ link.href=url;link.target='_blank';link.rel='noopener';
+ link.textContent=document.documentElement.lang==='hu'?'Megtekintés az Instagramon':'View on Instagram';
+ block.append(link);
+ screenBox.replaceChildren(block);
+ if(window.instgrm?.Embeds){window.instgrm.Embeds.process();return}
+ if(!instagramScript){
+  instagramScript=document.createElement('script');
+  instagramScript.async=true;instagramScript.src='https://www.instagram.com/embed.js';
+  instagramScript.onload=()=>window.instgrm?.Embeds?.process();
+  instagramScript.onerror=()=>{instagramScript.remove();instagramScript=null};
+  document.head.append(instagramScript);
+ }
+}
 const entries = Array.from(document.querySelectorAll('.watch,.frame,.play')).filter(a=>format(a));
 entries.forEach(link=>{
   link.removeAttribute('target');
@@ -33,6 +53,7 @@ entries.forEach(link=>{
     backup.hidden=!link.href.includes('/215658251');
     cinema.classList.toggle('vertical',platform==='TikTok');
     cinema.classList.toggle('instagram',platform==='Instagram');
+    if(platform==='Instagram'){cinema.showModal();showInstagram(url);return}
     const frame=document.createElement('iframe');
     frame.title=title;
     frame.allow='autoplay; fullscreen; picture-in-picture; encrypted-media';

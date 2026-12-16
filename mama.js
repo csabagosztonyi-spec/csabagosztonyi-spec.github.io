@@ -7,12 +7,12 @@
   const len=tv?series.length:ids.length;
   current=(n+len)%len;
   const shot=tv?series[current].querySelector('img'):null;
-  const title=tv?shot.alt:'Mama szeme fénye';
+  const title=tv?shot.alt:document.querySelector('#mama h3').textContent;
   dialog.querySelector('strong').textContent=title;
   dialog.setAttribute('aria-label',title);
   dialog.classList.toggle('serial',tv);
   dialog.classList.toggle('hangar',tv&&title==='Fapad');
-  image.src=tv?shot.src:'mama-'+ids[current]+'.png';
+  image.src=tv?shot.src:'mama-'+ids[current]+'.jpg';
   image.alt=title+' · '+(current+1);
   count.value=(current+1)+' / '+len;
  }

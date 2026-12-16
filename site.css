@@ -1,0 +1,66 @@
+/* Layout and components added in the December 2026 rework. Loaded after base.css and cinema.css. */
+
+/* Hero: tagline under the name, colour portrait on a dark backdrop */
+#top .tagline{font:italic clamp(19px,1.65vw,28px)/1.3 Georgia,serif;color:#e7deca;margin:-.35em 0 1.5em;max-width:21em;text-wrap:balance}
+@media(min-width:761px){
+ #top img.photo.headColour{object-fit:contain;object-position:right center}
+}
+@media(max-width:760px){
+ #top{min-height:690px}
+ #top .tagline{font-size:16px;margin:-.25em 0 1.05em}
+ #top img.photo[class*="head"],#motion{height:calc(100% - 380px)}
+ #top img.photo.headColour{object-fit:contain;object-position:50% 0}
+}
+
+/* Section rhythm */
+#video h3{margin-top:1.5em}
+#video .archive{margin-top:3rem}
+#video .archive #fapad h3{margin-top:1em}
+
+/* Instagram embeds */
+.ig-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:clamp(16px,2vw,32px);align-items:start}
+.ig{margin:0;min-width:0}
+.ig .instagram-media{margin:0!important;min-width:0!important;width:100%!important;max-width:100%!important;border-radius:4px!important;border:1px solid #2b2b2b!important;box-shadow:none!important;background:#151515!important}
+.ig blockquote.instagram-media>a{display:block;padding:72px 20px;text-align:center;color:var(--gold);font:16px Arial}
+.ig iframe{border-radius:4px!important;max-width:100%!important;min-width:0!important}
+.ig figcaption{font:clamp(17px,1.4vw,22px)/1.3 Georgia,serif;color:#ece9e1;margin-top:12px}
+#making-of .ig-grid{max-width:780px}
+
+/* Two types */
+#profile .types2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,96px)}
+#profile .type figure{margin:0 0 1.6rem}
+#profile .type img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+#profile .type:first-child img{object-position:60% 30%}
+#profile .type:last-child img{object-position:50% 14%}
+#profile .type figcaption,#profile .type figcaption a{font:13px Arial;color:#a8a49c;margin-top:8px}
+#profile h3{font-size:clamp(30px,2.7vw,48px);margin:0 0 .45em}
+#profile .type p{font-size:clamp(17px,1.25vw,21px);line-height:1.55}
+.examples{list-style:none;margin:1.4rem 0 0;padding:0;border-top:1px solid #393939}
+.examples li{padding:13px 0;border-bottom:1px solid #393939;color:#bfbab2;font:16px/1.4 Arial,sans-serif}
+.examples li>span:first-child{color:#f5f3ec}
+.examples a{color:#bfbab2;text-decoration:underline;text-decoration-color:#777;text-underline-offset:4px}
+#profile .intl{margin:3.5rem 0 0;max-width:44em;font-size:clamp(17px,1.3vw,21px);color:#dedbd7;border-left:2px solid var(--gold);padding-left:1.2em}
+@media(max-width:760px){#profile .types2{grid-template-columns:1fr;gap:60px}}
+
+/* Casting photos: eight shots, four per row */
+@media(min-width:761px){.castGrid{grid-template-columns:repeat(4,minmax(0,1fr))!important}}
+.shot.shotColour img{object-position:50% 6%}
+.portrait-credit{margin:14px 0 0;font:14px Arial;color:#a8a49c}
+#photos #stills,#photos #mama{margin-top:clamp(56px,7vw,110px)}
+#photos #stills h3,#photos #mama h3{font-size:clamp(32px,3vw,55px);margin:0 0 .55em}
+@media(min-width:1050px){.serialGrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.mamaLine{font-size:clamp(16px,1.2vw,19px);max-width:46em;color:#cfcac2}
+.stillCredit{flex-wrap:wrap}
+
+/* Credits */
+.imdbMore{margin:2rem 0 0;font-size:16px}
+.imdbMore a{color:var(--gold);text-decoration:underline;text-underline-offset:4px}
+
+/* Contact */
+#contact{display:block;padding-bottom:clamp(64px,8vw,130px)}
+.contactLead{max-width:30em}
+.bigmail{display:inline-block;font:normal clamp(28px,4.6vw,78px)/1.1 Georgia,serif;letter-spacing:-.03em;color:var(--gold);overflow-wrap:anywhere;margin:.25em 0 .7em;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+.bigmail:hover{color:#fff}
+.contactLinks{display:flex;flex-wrap:wrap;align-items:center;gap:16px 30px;font-size:16px}
+.contactLinks a:not(.imdb):not(.port){color:var(--gold);border-bottom:1px solid;padding:6px 0}
+footer{font-size:14px}

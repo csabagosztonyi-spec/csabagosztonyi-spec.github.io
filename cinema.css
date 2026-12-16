@@ -351,3 +351,17 @@ html[lang="en"] #works .filters button{padding:8px; font-size:clamp(15px,1.6vw,2
 
 .shot.shotLakos img{object-position:center 25%}
 .portrait-credit{font-size:.875rem;color:#aaa;margin-top:12px}
+
+#top img.photo.headLakos{object-fit:cover;object-position:50% 20%}
+#top img.photo.headIntel{object-fit:contain;object-position:right center}
+@media(max-width:760px){#top img.photo.headLakos{object-fit:contain;object-position:center top}#top img.photo.headIntel{object-position:center top}}
+.shot.shotIntel img{object-position:50% 8%}
+.edit-note{position:absolute;bottom:10px;left:10px;font:12px Arial;color:#fff;background:#000b;padding:5px 7px}
+#player.instagram{width:min(560px,96vw);overflow:auto}
+#player.instagram .screenBox{height:auto;max-height:calc(100dvh - 100px);min-height:180px;overflow:auto;background:#fff;color:#161616}
+#player.instagram .instagram-media{box-sizing:border-box;min-width:0!important;max-width:100%!important;width:100%!important;margin:0!important;padding:0!important}
+#player.instagram .screenBox>iframe{max-width:100%;min-height:330px}
+#player.instagram .screenBox>blockquote>a{display:block;padding:28px 20px;text-align:center;color:#151515}
+
+@media(min-width:1050px){.castGrid{grid-template-columns:repeat(5,minmax(0,1fr))}.serialGrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:760px){#casting{display:flex;flex-direction:column}#casting .facts{order:-1}}
