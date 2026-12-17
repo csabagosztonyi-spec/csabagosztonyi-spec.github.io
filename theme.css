@@ -120,3 +120,4 @@ footer span{font-size:12px}
 /* Player and lightboxes */
 #playerTitle{font-size:15px!important;font-weight:500}
 .playerFoot{font-size:13px}
+#works .row strong *,h1 *,h2 *,h3 *,blockquote *{font-family:var(--serif)!important}
