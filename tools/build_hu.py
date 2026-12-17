@@ -8,10 +8,22 @@ Hungarian text without running JavaScript. Run after every change to index.html:
 
     python3 tools/build_hu.py
 """
-import html, pathlib, re, sys
+import html, pathlib, re, subprocess, sys
 
 root = pathlib.Path(__file__).resolve().parent.parent
-src = (root / 'index.html').read_text(encoding='utf-8')
+def credits_html(lang):
+    return subprocess.run(['node', str(root / 'tools' / 'render_credits.js'), lang], check=True, capture_output=True, text=True).stdout
+
+CRED = re.compile(r'<div id="credits">.*?</div><p class="imdbMore">', re.S)
+def put_credits(text, lang):
+    new, n = CRED.subn(lambda m: '<div id="credits">' + credits_html(lang) + '</div><p class="imdbMore">', text)
+    if n != 1:
+        sys.exit('build_hu: credits container not found')
+    return new
+
+# The English page carries the Film credits as plain HTML too (the script re-renders them on load).
+src = put_credits((root / 'index.html').read_text(encoding='utf-8'), 'en')
+(root / 'index.html').write_text(src, encoding='utf-8')
 s = src
 
 def sub1(old, new):
@@ -22,7 +34,7 @@ def sub1(old, new):
 
 # --- head -------------------------------------------------------------
 sub1('<html lang="en">', '<html lang="hu">')
-s = re.sub(r'<title>.*?</title>', '<title>Gosztonyi Csaba – színész | Budapest</title>', s, count=1)
+s = re.sub(r'<title>.*?</title>', '<title>Gosztonyi Csaba színész – showreel, szerepek, castingfotók</title>', s, count=1)
 s = re.sub(r'<meta name="description" content="[^"]*">',
            '<meta name="description" content="Gosztonyi Csaba színész, Budapest és Belgrád. 190 cm, játszható életkor 45–58, angolul folyékonyan beszél. Showreel, jelenetek, szerepek (Berlin Station, Treadstone, Nem vagyok a barátod), castingfotók és közvetlen elérhetőség.">', s, count=1)
 sub1('<link rel="canonical" href="https://csabagosztonyi.com/">', '<link rel="canonical" href="https://csabagosztonyi.com/hu">')
@@ -63,6 +75,7 @@ def attr_fix(m):
     return t
 s, n_attr = re.subn(r'<[a-zA-Z][^>]*\sdata-hu-(?:alt|label|title|href)="[^"]*"[^>]*>', attr_fix, s)
 
+s = put_credits(s, 'hu')
 left = len(re.findall(r'\sdata-hu="', s)) - len(re.findall(r'\sdata-en="', s))
 s = s.replace('<!doctype html>', '<!doctype html>\n<!-- Generated from index.html by tools/build_hu.py. Do not edit by hand. -->', 1)
 (root / 'hu.html').write_text(s, encoding='utf-8')
