@@ -56,7 +56,7 @@ h3,#video h3,#upcoming h3,#casting h3,#photos h3,#profile h3{font-weight:400;let
 
 /* Body copy */
 p{font-size:clamp(17px,1.12vw,19px);line-height:1.65;color:var(--text);max-width:44em}
-#profile .type p,#profile .intl{font-size:clamp(17px,1.15vw,19px);line-height:1.65}
+#profile .type p,.intl{font-size:clamp(17px,1.15vw,19px);line-height:1.65}
 .mamaLine{font-size:17px}
 
 /* Scene thumbnails and lists */
@@ -77,7 +77,7 @@ details>summary:hover{color:#fff}
 .examples li{font-size:15px;border-bottom-color:var(--line);color:var(--muted)}
 .examples li>span:first-child{color:var(--ink);font-weight:500}
 #profile .carousel figcaption,#profile .type figcaption a{font-size:12px!important;letter-spacing:.02em;color:var(--muted)}
-#profile .intl{border-left-color:var(--gold)}
+.intl{border-left-color:var(--gold)}
 
 /* Photos */
 .castingHead a,.downloads a,.contactLinks a:not(.imdb):not(.port){font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}

@@ -39,7 +39,7 @@
 .examples li{padding:13px 0;border-bottom:1px solid #393939;color:#bfbab2;font:16px/1.4 Arial,sans-serif}
 .examples li>span:first-child{color:#f5f3ec}
 .examples a{color:#bfbab2;text-decoration:underline;text-decoration-color:#777;text-underline-offset:4px}
-#profile .intl{margin:3.5rem 0 0;max-width:44em;font-size:clamp(17px,1.3vw,21px);color:#dedbd7;border-left:2px solid var(--gold);padding-left:1.2em}
+.intl{margin:clamp(40px,5vw,80px) 0 0;max-width:44em;font-size:clamp(17px,1.3vw,21px);color:#dedbd7;border-left:2px solid var(--gold);padding-left:1.2em}
 @media(max-width:760px){#profile .types2{grid-template-columns:1fr;gap:60px}}
 
 /* Casting photos: eight shots, four per row */
@@ -131,7 +131,7 @@ footer{font-size:14px}
 html[lang="hu"] #top .tagline{display:none}
 
 /* Approach */
-#approach .lead{font-size:clamp(20px,1.7vw,28px);line-height:1.45;color:var(--ink);max-width:34em;margin-bottom:clamp(40px,5vw,80px)}
+#approach .ars{font-family:var(--serif)!important;font-size:clamp(25px,2.2vw,38px);line-height:1.28;color:var(--ink);max-width:25em;margin:0 0 clamp(40px,5vw,80px);letter-spacing:-.005em}
 #approach .quotes{display:grid;grid-template-columns:1fr;gap:clamp(24px,3.5vw,64px);padding-block:clamp(28px,3vw,48px);border-block:1px solid var(--line)}
 #approach .quotes figure{margin:0;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
 #approach .quotes blockquote{margin:0;font-size:clamp(23px,1.9vw,32px)!important;line-height:1.18!important}
