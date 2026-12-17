@@ -181,7 +181,7 @@ function setLang(l){en=l==='en';document.documentElement.lang=l;
  document.title=en?'Csaba Gosztonyi – Actor | Budapest':'Gosztonyi Csaba – színész | Budapest';
  document.querySelector('h1').innerHTML=en?'Csaba<br>Gosztonyi':'Gosztonyi<br>Csaba';
  all('[data-hu]').forEach(b=>{if(b.dataset[l]!==undefined)b.textContent=b.dataset[l]});
- all('[data-hu-alt],[data-hu-label],[data-hu-title]').forEach(e=>{for(const[k,a]of[['huAlt','alt'],['huLabel','aria-label'],['huTitle','title'],['huHref','href']]){if(e.dataset[k]===undefined)continue;const ek='en'+k.slice(2);if(e.dataset[ek]===undefined)e.dataset[ek]=e.getAttribute(a)||'';e.setAttribute(a,en?e.dataset[ek]:e.dataset[k])}});
+ all('[data-hu-alt],[data-hu-label],[data-hu-title],[data-hu-href]').forEach(e=>{for(const[k,a]of[['huAlt','alt'],['huLabel','aria-label'],['huTitle','title'],['huHref','href']]){if(e.dataset[k]===undefined)continue;const ek='en'+k.slice(2);if(e.dataset[ek]===undefined)e.dataset[ek]=e.getAttribute(a)||'';e.setAttribute(a,en?e.dataset[ek]:e.dataset[k])}});
  langs.forEach(c=>c.setAttribute('aria-pressed',c.lang===l));orderTabs();show(cat);slide(0);
  const q=new URLSearchParams(location.search);if(en)q.delete('lang');else q.set('lang','hu');
  history.replaceState(null,'',location.pathname+(q.toString()?'?'+q:'')+location.hash);}
