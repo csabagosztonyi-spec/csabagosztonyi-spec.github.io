@@ -128,7 +128,7 @@ html[lang="en"] [data-lang="en"],html[lang="hu"] [data-lang="hu"]{display:block}
 </main>
 </div>
 <script>
-(()=>{const q=new URLSearchParams(location.search).get('lang');const l=q==='hu'?'hu':'en';document.documentElement.lang=l;document.title=l==='hu'?'Impresszum és adatkezelés – Gosztonyi Csaba':'Legal notice and privacy – Csaba Gosztonyi';const h=document.getElementById('home');h.href=l==='hu'?'/?lang=hu':'/';h.textContent=l==='hu'?'← Gosztonyi Csaba':'← Csaba Gosztonyi';document.querySelectorAll('.langs a').forEach(a=>{a.setAttribute('aria-current',a.dataset.l===l);a.href='?lang='+a.dataset.l+location.hash});})();
+(()=>{const q=new URLSearchParams(location.search).get('lang');const l=q==='hu'?'hu':'en';document.documentElement.lang=l;document.title=l==='hu'?'Impresszum és adatkezelés – Gosztonyi Csaba':'Legal notice and privacy – Csaba Gosztonyi';const h=document.getElementById('home');h.href=l==='hu'?'/hu':'/';h.textContent=l==='hu'?'← Gosztonyi Csaba':'← Csaba Gosztonyi';document.querySelectorAll('.langs a').forEach(a=>{a.setAttribute('aria-current',a.dataset.l===l);a.href='?lang='+a.dataset.l+location.hash});})();
 </script>
 </body>
 </html>
