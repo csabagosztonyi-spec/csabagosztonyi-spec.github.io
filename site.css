@@ -149,3 +149,5 @@ html[lang="hu"] #top .tagline{display:none}
 #approach .clip b{font-weight:500}
 #approach .clip span{color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
 html[lang="en"] .huOnly{display:none!important}
+#works .award{display:block;margin-top:.4em;font-size:13px;line-height:1.45;color:var(--gold);letter-spacing:.01em;max-width:46em}
+#stage .feature .award{margin:.2em 0 1.1em;font-size:14px!important;line-height:1.45;color:var(--gold);letter-spacing:.01em}
