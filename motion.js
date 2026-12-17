@@ -49,7 +49,7 @@
   }
   const [start,end,x,y,zoom,light,source=215658251]=shots[i];
   const frame=document.createElement('iframe');
-  frame.title='Csaba Gosztonyi · Showreel';frame.tabIndex=-1;frame.allow='autoplay';
+  frame.title=(document.documentElement.lang==='hu'?'Gosztonyi Csaba':'Csaba Gosztonyi')+' · Showreel';frame.tabIndex=-1;frame.allow='autoplay';
   frame.style.cssText='opacity:0;--x:'+x+'%;--y:'+y+'%;--zoom:'+zoom+';--light:'+light;
   frame.src='https://player.vimeo.com/video/'+source+'?background=1&autopause=0&muted=1&controls=0&playsinline=1&dnt=1#t='+start+'s';
   box.append(frame);
