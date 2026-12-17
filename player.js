@@ -37,7 +37,7 @@ function showInstagram(url){
   document.head.append(instagramScript);
  }
 }
-const entries = Array.from(document.querySelectorAll('.watch,.frame,.play')).filter(a=>format(a));
+const entries = Array.from(document.querySelectorAll('.watch,.frame,.play,.clip')).filter(a=>format(a));
 entries.forEach(link=>{
   link.removeAttribute('target');
   link.setAttribute('aria-haspopup','dialog');
@@ -45,7 +45,7 @@ entries.forEach(link=>{
     if(evt.metaKey||evt.ctrlKey||evt.shiftKey||evt.altKey)return;
     evt.preventDefault();
     const [platform,url] = format(link);
-    const title = link.closest('article')?.querySelector('h3')?.textContent || link.querySelector('b')?.textContent || 'Showreel · 2017';
+    const title = (link.classList.contains('clip')&&link.querySelector('b')?.textContent) || link.closest('article')?.querySelector('h3')?.textContent || link.querySelector('b')?.textContent || 'Showreel · 2017';
     caption.textContent=title;
     external.href=link.href;
     external.textContent=platform==='TikTok'?(document.documentElement.lang==='hu'?'Megnyitás a TikTokon ↗':'Watch on TikTok ↗'):platform==='Instagram'?(document.documentElement.lang==='hu'?'Megnyitás az Instagramon ↗':'Watch on Instagram ↗'):platform+' ↗';

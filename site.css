@@ -140,3 +140,11 @@ html[lang="hu"] #top .tagline{display:none}
 #approach .points h3{font-size:clamp(28px,2.3vw,40px);margin:0 0 .5em}
 #approach .points p{font-size:clamp(16px,1.08vw,18px)}
 @media(max-width:900px){#approach .quotes,#approach .points{grid-template-columns:1fr}}
+#approach .quotes .gloss{margin:-4px 0 auto;font-size:15px;line-height:1.55;color:var(--muted);max-width:28em}
+#approach .clip{display:inline-flex;align-items:center;gap:12px;margin-top:22px;color:var(--ink);font-size:15px;text-decoration:none}
+#approach .clip i{flex:none;width:36px;height:36px;border:1px solid #fff6;border-radius:50%;display:grid;place-items:center;transition:background .2s,border-color .2s}
+#approach .clip i:after{content:"";border-left:9px solid var(--gold);border-block:6px solid transparent;margin-left:3px}
+#approach .clip:hover i{background:var(--gold);border-color:var(--gold)}
+#approach .clip:hover i:after{border-left-color:#111}
+#approach .clip b{font-weight:500}
+#approach .clip span{color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
