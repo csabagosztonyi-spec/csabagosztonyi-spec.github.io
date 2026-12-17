@@ -151,3 +151,6 @@ html[lang="hu"] #top .tagline{display:none}
 html[lang="en"] .huOnly{display:none!important}
 #works .award{display:block;margin-top:.4em;font-size:13px;line-height:1.45;color:var(--gold);letter-spacing:.01em;max-width:46em}
 #stage .feature .award{margin:.2em 0 1.1em;font-size:14px!important;line-height:1.45;color:var(--gold);letter-spacing:.01em}
+.contactForm .privacyNote{margin:-4px 0 0;font-size:13px;line-height:1.5;color:var(--muted)}
+.contactForm .privacyNote a{color:var(--text);text-underline-offset:3px}
+footer .legal{color:inherit;text-underline-offset:3px}

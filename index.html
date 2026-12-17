@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://player.vimeo.com">
 <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 
-<link rel="stylesheet" href="base.css?v=20261217p"><link rel="stylesheet" href="cinema.css?v=20261217p"><link rel="stylesheet" href="site.css?v=20261217u"><link rel="stylesheet" href="theme.css?v=20261217t">
+<link rel="stylesheet" href="base.css?v=20261217p"><link rel="stylesheet" href="cinema.css?v=20261217p"><link rel="stylesheet" href="site.css?v=20261217v"><link rel="stylesheet" href="theme.css?v=20261217t">
 <main>
 <div id="top">
 <img class="photo headGlasses on" src="Csaba-Gosztonyi-Glasses.webp" width="1152" height="1536" fetchpriority="high" alt="Csaba Gosztonyi, actor – portrait" data-hu-alt="Gosztonyi Csaba színész – portré">
@@ -139,6 +139,7 @@
 <label><span data-hu="Üzenet">Message</span><textarea name="message" rows="5" required></textarea></label>
 <button type="submit" data-hu="Küldés">Send</button>
 <p class="formNote" role="status" aria-live="polite"></p>
+<p class="privacyNote"><span data-hu="Az üzenetet a FormSubmit szolgáltatás továbbítja e-mailben.">Your message is forwarded by email via FormSubmit.</span> <a href="legal.html#privacy" data-hu-href="legal.html?lang=hu#adatkezeles" data-hu="Adatkezelési tájékoztató">Privacy notice</a></p>
 </form></section></main>
 
 <dialog id="filmPhotos" aria-label="Make Mama So Proud" data-hu-label="Mama büszkesége"><img alt=""><div><strong>Make Mama So Proud</strong><button aria-label="Previous" data-hu-label="Előző">←</button><output aria-live="polite"></output><button aria-label="Next" data-hu-label="Következő">→</button><button aria-label="Close" data-hu-label="Bezárás">×</button></div></dialog><script src="mama.js?v=20261217p" defer></script>
@@ -147,7 +148,7 @@
 <div class="screenBox"></div>
 <div class="playerFoot"><a href="#" target="_blank" rel="noopener"></a><a class="backup" href="https://www.imdb.com/video/vi1756346649/" target="_blank" rel="noopener" data-hu="Megnézem az IMDb-n ↗">Also on IMDb ↗</a></div>
 </div></dialog>
-<footer><span data-hu="© 2026 Gosztonyi Csaba">© 2026 Csaba Gosztonyi</span><div class="links"><a class="imdb" href="https://www.imdb.com/name/nm3236732/">IMDb</a><a class="port" href="https://port.hu/adatlap/szemely/gosztonyi-csaba/person-215672">PORT.hu</a></div><a href="#top" data-hu="↑ Vissza az elejére">↑ Back to top</a><span data-hu="A filmképek forrása: PORT.hu, ČSFD">Stills · PORT.hu, ČSFD</span></footer>
+<footer><span data-hu="© 2026 Gosztonyi Csaba">© 2026 Csaba Gosztonyi</span><div class="links"><a class="imdb" href="https://www.imdb.com/name/nm3236732/">IMDb</a><a class="port" href="https://port.hu/adatlap/szemely/gosztonyi-csaba/person-215672">PORT.hu</a></div><a href="#top" data-hu="↑ Vissza az elejére">↑ Back to top</a><span data-hu="A filmképek forrása: PORT.hu, ČSFD">Stills · PORT.hu, ČSFD</span><a class="legal" href="legal.html" data-hu-href="legal.html?lang=hu" data-hu="Impresszum és adatkezelés">Legal notice and privacy</a></footer>
 <script>
 const all=s=>[...document.querySelectorAll(s)],photos=all('.photo'),tabs=all('.filters button'),langs=all('.langs button');
 let n=0,cat=0,en=true;
@@ -180,7 +181,7 @@ function setLang(l){en=l==='en';document.documentElement.lang=l;
  document.title=en?'Csaba Gosztonyi – Actor | Budapest':'Gosztonyi Csaba – színész | Budapest';
  document.querySelector('h1').innerHTML=en?'Csaba<br>Gosztonyi':'Gosztonyi<br>Csaba';
  all('[data-hu]').forEach(b=>{if(b.dataset[l]!==undefined)b.textContent=b.dataset[l]});
- all('[data-hu-alt],[data-hu-label],[data-hu-title]').forEach(e=>{for(const[k,a]of[['huAlt','alt'],['huLabel','aria-label'],['huTitle','title']]){if(e.dataset[k]===undefined)continue;const ek='en'+k.slice(2);if(e.dataset[ek]===undefined)e.dataset[ek]=e.getAttribute(a)||'';e.setAttribute(a,en?e.dataset[ek]:e.dataset[k])}});
+ all('[data-hu-alt],[data-hu-label],[data-hu-title]').forEach(e=>{for(const[k,a]of[['huAlt','alt'],['huLabel','aria-label'],['huTitle','title'],['huHref','href']]){if(e.dataset[k]===undefined)continue;const ek='en'+k.slice(2);if(e.dataset[ek]===undefined)e.dataset[ek]=e.getAttribute(a)||'';e.setAttribute(a,en?e.dataset[ek]:e.dataset[k])}});
  langs.forEach(c=>c.setAttribute('aria-pressed',c.lang===l));orderTabs();show(cat);slide(0);
  const q=new URLSearchParams(location.search);if(en)q.delete('lang');else q.set('lang','hu');
  history.replaceState(null,'',location.pathname+(q.toString()?'?'+q:'')+location.hash);}
@@ -203,4 +204,4 @@ if(/activat/i.test(d.message||'')){note.textContent=hu?'Az űrlap még nincs akt
 catch{note.textContent=hu?'Nem sikerült elküldeni. Írj közvetlenül a fenti címre.':'Sending failed. Please write to the address above.'}finally{btn.disabled=false}});})();
 const openFor=h=>{const el=h&&h.length>1&&document.getElementById(decodeURIComponent(h.slice(1)));const d=el&&el.closest('details');if(d&&!d.open)d.open=true};
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a)openFor(a.getAttribute('href'))},true);addEventListener('hashchange',()=>openFor(location.hash));openFor(location.hash);
-</script><script src="player.js?v=20261217q"></script><script defer src="https://player.vimeo.com/api/player.js"></script><script defer src="motion.js?v=20261217t"></script><script src="wardrobe.js?v=20261217p"></script></html>
+</script><script src="player.js?v=20261217u"></script><script defer src="https://player.vimeo.com/api/player.js"></script><script defer src="motion.js?v=20261217t"></script><script src="wardrobe.js?v=20261217p"></script></html>

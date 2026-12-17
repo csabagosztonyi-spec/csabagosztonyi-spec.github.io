@@ -8,7 +8,7 @@ const format = link => {
   if (/\.mp4$/i.test(u.pathname)) return ['Video', u.href];
   if (u.hostname === 'www.youtube.com') {
     const offset = parseInt(u.searchParams.get('t'),10)||0;
-    return ['YouTube','https://www.youtube.com/embed/'+u.searchParams.get('v')+'?playsinline=1&autoplay=1&rel=0&start='+offset];
+    return ['YouTube','https://www.youtube-nocookie.com/embed/'+u.searchParams.get('v')+'?playsinline=1&autoplay=1&rel=0&start='+offset];
   }
   if (u.hostname === 'www.tiktok.com')
     return ['TikTok','https://www.tiktok.com/player/v1/'+u.pathname.split('/').pop()+'?autoplay=1&rel=0'];
