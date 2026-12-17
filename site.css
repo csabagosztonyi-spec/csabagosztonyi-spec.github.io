@@ -94,3 +94,17 @@ footer{font-size:14px}
 #stage .stageLead{max-width:48em}
 #stage .stageLead blockquote{margin-top:0}
 #stage .stageMore .feature:first-of-type{margin-top:2.5rem}
+
+/* Contact form */
+.contactForm{display:grid;gap:18px;max-width:720px;margin-top:.5rem}
+.contactForm .frow{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.contactForm label{display:grid;gap:7px;font:15px Arial,sans-serif;color:#cfcac2}
+.contactForm input,.contactForm textarea{width:100%;background:#161616;color:#f5f3ec;border:1px solid #555;padding:13px 14px;font:16px/1.4 Arial,sans-serif;border-radius:2px}
+.contactForm input:focus,.contactForm textarea:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--gold)}
+.contactForm textarea{resize:vertical;min-height:130px}
+.contactForm button{justify-self:start;background:var(--gold);color:#111;padding:14px 28px;font:600 16px Arial,sans-serif;border-radius:2px}
+.contactForm button:hover{background:#fff}
+.contactForm button[disabled]{opacity:.6;cursor:wait}
+.contactForm .formNote{margin:0;font-size:16px;min-height:1.4em;color:#e7deca}
+.contactForm .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+@media(max-width:760px){.contactForm .frow{grid-template-columns:1fr}}
