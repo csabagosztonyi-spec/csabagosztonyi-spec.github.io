@@ -109,3 +109,17 @@ footer{font-size:14px}
 .contactForm .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 @media(max-width:760px){.contactForm .frow{grid-template-columns:1fr}}
 .frames #fapad{margin-bottom:0}
+
+/* Hero: video slides and their caption */
+#top video.photo{position:absolute;top:84px;right:0;width:52%;height:calc(100% - 152px);object-fit:cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 16%);mask-image:linear-gradient(90deg,transparent,#000 16%);background:transparent}
+.heroWatch{position:absolute;right:max(5%,24px);bottom:96px;z-index:3;display:inline-flex!important;align-items:center;gap:12px;background:#000000b3;padding:11px 16px!important;border-radius:28px;border:1px solid #ffffff2e!important;color:#fff!important;width:auto!important;backdrop-filter:blur(6px)}
+.heroWatch[hidden]{display:none!important}
+.heroWatch b{font-size:14px!important;font-weight:500;color:#fff!important}
+.heroWatch span{font-size:11px!important;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)!important;margin:0!important}
+.heroWatch:hover{border-color:var(--gold)!important}
+#top.playing .heroWatch{display:none!important}
+@media(max-width:760px){
+ #top video.photo{top:70px;width:100%;height:calc(100% - 380px);-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
+ .heroWatch{right:6%;left:6%;bottom:auto;top:calc(100% - 430px);justify-content:space-between;padding:9px 14px!important}
+ .heroWatch b{font-size:13px!important}
+}
