@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gosztonyi Csaba – moderátor és házigazda</title>
+<meta name="description" content="Konferenciák, kerekasztalok, színpadi interjúk és podcastok vezetése magyarul és angolul. Referenciák, témák és ajánlatkérés.">
+<meta property="og:title" content="Gosztonyi Csaba – moderátor és házigazda">
+<meta property="og:description" content="Konferenciák, kerekasztalok, színpadi interjúk és podcastok vezetése magyarul és angolul.">
+<meta property="og:image" content="https://csabagosztonyi.com/moderator/img/stage-cohosts.jpg">
+<link rel="canonical" href="https://csabagosztonyi.com/moderator/">
+<!--fonts-->
+<style>
+@font-face{font-family:"Instrument Serif";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/instrument-serif-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Instrument Serif";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/instrument-serif-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/instrument-serif-latin-400-italic.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/instrument-serif-latin-ext-400-italic.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/inter-latin-wght-normal.woff2) format("woff2-variations");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/inter-latin-ext-wght-normal.woff2) format("woff2-variations");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+</style>
+<!--/fonts-->
+<style>
+:root{color-scheme:dark;--serif:"Instrument Serif","Iowan Old Style",Georgia,serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--ink:#f4f1ea;--text:#d9d5cc;--muted:#9d988e;--line:#2a2927;--gold:#d8c49c;--bg:#0b0b0b;--pad:clamp(20px,6vw,96px)}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--bg);color:var(--ink);scroll-behavior:smooth;scroll-padding-top:72px;-webkit-font-smoothing:antialiased;counter-reset:sec}
+body{margin:0;font:16px/1.6 var(--sans);overflow-x:clip}
+::selection{background:var(--gold);color:#111}
+a,button{color:inherit;text-decoration:none;font:inherit}
+button{cursor:pointer;border:0;background:none;padding:0}
+a:hover{color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+h1,h2,h3,blockquote,.big,.row strong{font-family:var(--serif);font-weight:400;margin:0}
+p{margin:0 0 1em;color:var(--text);font-size:clamp(17px,1.12vw,19px);line-height:1.65;max-width:44em}
+img{display:block;max-width:100%}
+
+header{position:fixed;inset:0 0 auto;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:24px;height:72px;padding-inline:var(--pad);transition:background .3s}
+header.solid{background:#0b0b0bee;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.home{font:28px/1 var(--serif);letter-spacing:-.02em;white-space:nowrap}
+.home span{color:var(--gold)}
+nav{display:flex;gap:clamp(16px,2.4vw,36px);font-size:14px}
+nav a{color:#d6d1c7}
+.langs{display:flex;gap:10px;align-items:center;font-size:12px;font-weight:500;letter-spacing:.12em}
+.langs i{height:14px;border-left:1px solid #666}
+.langs button{padding:12px 2px;color:var(--muted)}
+.langs button[aria-pressed=true]{color:var(--gold)}
+
+#top{position:relative;isolation:isolate;min-height:min(100svh,980px);display:flex;align-items:center;padding:120px var(--pad) 80px;overflow:hidden;background:#090909}
+#top>img{position:absolute;inset:0 0 0 auto;width:58%;height:100%;object-fit:cover;object-position:center 22%;z-index:-2;mask-image:linear-gradient(90deg,transparent,#000 38%)}
+#top:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#0008,transparent 25%,transparent 70%,#000c)}
+.intro{max-width:720px}
+.kicker{font-size:13px;color:var(--muted);letter-spacing:.04em;margin-bottom:28px}
+h1{font-size:clamp(52px,7.4vw,116px);line-height:.95;letter-spacing:-.03em;margin:0 0 .28em -.04em}
+.tagline{font:italic clamp(22px,1.9vw,32px)/1.25 var(--serif);color:var(--gold);margin:0 0 1.2em}
+.lead{font-size:clamp(17px,1.2vw,20px);max-width:32em}
+.ctas{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;margin-top:34px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:12px 24px;border:1px solid var(--gold);color:var(--ink);font-weight:500}
+.btn:hover{background:var(--gold);color:#111}
+.play{display:inline-flex;align-items:center;gap:10px;min-height:48px;color:var(--gold)}
+.play:before{content:"";border:6px solid transparent;border-left:10px solid currentColor;border-right:0}
+.play:hover{color:var(--ink)}
+
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid var(--line);padding-inline:var(--pad);background:#0e0e0d}
+.facts div{padding:28px 20px 28px 0;border-right:1px solid var(--line);margin-right:20px}
+.facts div:last-child{border:0;margin:0}
+.big{display:block;font-size:clamp(40px,4.6vw,72px);line-height:1;color:var(--ink);margin-bottom:10px}
+.facts small{display:block;font-size:14px;color:var(--muted);line-height:1.45}
+
+main>section{padding:clamp(72px,9vw,150px) var(--pad);border-top:1px solid var(--line)}
+h2{font-size:clamp(44px,6vw,96px);line-height:1;letter-spacing:-.02em;margin-bottom:.5em}
+h2:before{counter-increment:sec;content:counter(sec,decimal-leading-zero);display:block;font:600 12px/1 var(--sans);letter-spacing:.22em;color:var(--gold);margin-bottom:1.6em}
+.sub{color:var(--muted);max-width:40em;margin-bottom:3rem}
+
+.formats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:0 40px;border-top:1px solid var(--line)}
+.formats article{padding:28px 0;border-bottom:1px solid var(--line)}
+.formats h3{font-size:clamp(28px,2.4vw,38px);line-height:1.05;margin-bottom:12px}
+.formats p{font-size:16px;margin:0}
+
+.topics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:40px 32px;border-top:1px solid var(--line);padding-top:32px}
+.topics h3{font-size:clamp(26px,2.2vw,34px);line-height:1.05;margin-bottom:14px;color:var(--gold)}
+.topics ul{list-style:none;padding:0;margin:0}
+.topics li{padding:9px 0;border-bottom:1px solid var(--line);color:var(--text);font-size:16px}
+.rows{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:7.5em minmax(0,1fr) minmax(0,1.15fr);gap:12px 3vw;padding:24px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.row time{color:var(--gold);font-size:15px;font-variant-numeric:tabular-nums}
+.row strong{display:block;font-size:clamp(26px,2.4vw,40px);line-height:1.08;letter-spacing:-.01em}
+.row em{display:block;font-style:normal;font-size:13px;color:var(--muted);margin-top:8px;letter-spacing:.02em}
+.row p{font-size:16px;margin:0}
+.row a{color:var(--gold);display:inline-block;margin-top:8px;font-size:15px}
+.row a:hover{color:var(--ink)}
+
+.gallery{margin-top:clamp(56px,6vw,96px)}
+.track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}
+.track::-webkit-scrollbar{display:none}
+.track figure{flex:0 0 auto;margin:0;scroll-snap-align:start}
+.track img{height:clamp(260px,38vw,520px);width:auto;max-width:86vw;object-fit:cover}
+figcaption{font-size:13px;color:var(--muted);margin-top:12px;max-width:40ch}
+.gnav{display:flex;gap:12px;align-items:center;margin-top:20px}
+.gnav button{width:44px;height:44px;border:1px solid #fff6;border-radius:50%;display:grid;place-items:center}
+.gnav button:hover{border-color:var(--gold);color:var(--gold)}
+.gnav button:before{content:"";width:8px;height:8px;border:solid currentColor;border-width:1px 1px 0 0;transform:translateX(-2px) rotate(45deg)}
+.gnav .prev:before{transform:translateX(2px) rotate(-135deg)}
+
+.split{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start}
+.split figure{margin:0;position:sticky;top:100px}
+.split figure img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 25%}
+.points{list-style:none;padding:0;margin:2rem 0;border-top:1px solid var(--line)}
+.points li{padding:20px 0;border-bottom:1px solid var(--line);color:var(--text);font-size:17px}
+.points b{display:block;color:var(--ink);font-weight:500;margin-bottom:4px}
+blockquote{font-style:italic;font-size:clamp(26px,2.4vw,42px);line-height:1.18;color:var(--ink);margin:2.4rem 0 .6rem}
+.source{font-size:13px;color:var(--muted)}
+
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;counter-reset:st;border-top:1px solid var(--line);padding-top:32px}
+.steps li{list-style:none}
+.steps li:before{counter-increment:st;content:counter(st);display:block;font:clamp(44px,4vw,64px)/1 var(--serif);color:var(--gold);margin-bottom:16px}
+.steps b{display:block;font-weight:500;font-size:18px;margin-bottom:6px}
+.steps p{font-size:16px}
+ol.steps{padding-left:0;margin:0}
+
+#inquiry{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);background:#0e0e0d}
+.mail{font:clamp(26px,3vw,46px)/1.1 var(--serif);color:var(--gold);overflow-wrap:anywhere}
+form{display:grid;gap:22px}
+.frow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+label>span{display:block;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+input,select,textarea{width:100%;min-height:48px;padding:12px 14px;background:#141413;border:1px solid #3a3936;border-radius:0;color:var(--ink);font:16px/1.4 var(--sans)}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--gold) 50%),linear-gradient(135deg,var(--gold) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:40px}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold)}
+textarea{resize:vertical}
+form button{justify-self:start;min-height:50px;padding:12px 34px;background:var(--gold);color:#111;font-weight:600}
+form button:hover{background:var(--ink)}
+form button:disabled{opacity:.6}
+.hp{position:absolute;left:-9999px}
+.note{font-size:15px;color:var(--gold);min-height:1.4em;margin:0}
+.privacy{font-size:13px;color:var(--muted);margin:0}
+.privacy a{text-decoration:underline;text-underline-offset:3px}
+
+footer{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;padding:32px var(--pad);border-top:1px solid var(--line);font-size:13px;letter-spacing:.04em;color:var(--muted)}
+
+@media(max-width:900px){
+ nav{display:none}
+ #top{align-items:end;padding-bottom:56px}
+ #top>img{width:100%;height:72%;mask-image:linear-gradient(#000 45%,transparent);object-position:center 20%}
+ #top:after{background:linear-gradient(#0009,transparent 25%,transparent 35%,#090909cc 62%,#090909 80%)}
+ .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .facts div:nth-child(2){border:0;margin:0}
+ .facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+ .row{grid-template-columns:5.5em minmax(0,1fr)}
+ .row>div:last-child{grid-column:2}
+ .split,#inquiry{grid-template-columns:1fr}
+ .split figure{position:static;max-width:460px}
+ .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:560px){
+ .home{font-size:24px}
+ .frow,.steps{grid-template-columns:1fr}
+ .row{grid-template-columns:1fr;gap:6px}
+ .row>div:last-child{grid-column:auto}
+ .facts div{padding:22px 12px 22px 0;margin-right:12px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}header{transition:none}}
+</style>
+</head>
+<body>
+
+<header id="bar">
+ <a class="home" href="https://csabagosztonyi.com/" data-en-label="Back to the actor site" aria-label="Vissza a színészoldalra">Gosztonyi<span>.</span></a>
+ <nav>
+  <a href="#formats" data-en="Formats">Formátumok</a>
+  <a href="#topics" data-en="Topics">Témák</a>
+  <a href="#work" data-en="Selected work">Referenciák</a>
+  <a href="#approach" data-en="Background">Háttér</a>
+  <a href="#process" data-en="How I work">Munkamenet</a>
+  <a href="#inquiry" data-en="Request a quote">Ajánlatkérés</a>
+ </nav>
+ <div class="langs"><button lang="hu" aria-pressed="true">HU</button><i></i><button lang="en" aria-pressed="false">EN</button></div>
+</header>
+
+<main>
+<section id="top" aria-label="Moderátor és házigazda">
+ <img src="img/cohosts-portrait.jpg" alt="Gosztonyi Csaba és Bombera Krisztina, a THE SHIFT 2026 konferencia házigazdái" data-en-alt="Csaba Gosztonyi and Krisztina Bombera, hosts of THE SHIFT 2026 conference">
+ <div class="intro">
+  <p class="kicker" data-en="Moderator · Conference host · Podcast host · HU / EN">Moderátor · Konferencia-házigazda · Podcastgazda · HU / EN</p>
+  <h1 data-en="Moderator<br>and host">Moderátor<br>és házigazda</h1>
+  <p class="tagline" data-en="Conferences, panels and professional conversations, in Hungarian and English.">Konferenciák, kerekasztalok és szakmai beszélgetések vezetése magyarul és angolul.</p>
+  <p class="lead" data-en="I have been hosting industry events, panels and interviews since 2000. Most of my career has been in advertising and media; I have also worked as an actor for nearly twenty years, and I currently lead MOME Open School at Moholy-Nagy University of Art and Design.">2000 óta vezetek szakmai rendezvényeket, kerekasztalokat és interjúkat. Pályám nagy része a reklám- és médiaszakmához kötődik, közel húsz éve színészként is dolgozom, jelenleg pedig a Moholy-Nagy Művészeti Egyetem MOME Open School egységét vezetem.</p>
+  <div class="ctas">
+   <a class="btn" href="#inquiry" data-en="Request a quote">Ajánlatkérés</a>
+   <a class="play" href="https://indaplay.hu/hu/video/indaevents/the-shift-2026-gosztonyi-csaba-nemes-z-mario-perjes-tamas-steigervald-krisztian-a-jovo-fogyasztoi" target="_blank" rel="noopener" data-en="Video: a panel at THE SHIFT 2026">Videó: kerekasztal a THE SHIFT 2026-on</a>
+  </div>
+ </div>
+</section>
+
+<div class="facts" aria-label="Számokban">
+ <div><span class="big">600</span><small data-en="attendees at THE SHIFT 2026, which I co-hosted">fős közönség előtt vezettem a THE SHIFT 2026 konferenciát</small></div>
+ <div><span class="big">~200</span><small data-en="attendees at Freddie Öst’s masterclass, where I moderated the Q&amp;A">résztvevő Freddie Öst masterclassán, ahol a Q&amp;A-t vezettem</small></div>
+ <div><span class="big">18</span><small data-en="episodes and 32 guests in the Design Your Self podcast">epizód és 32 vendég a Design Your Self podcastban</small></div>
+ <div><span class="big">2000</span><small data-en="the year I started hosting industry events">óta vezetek szakmai rendezvényeket</small></div>
+</div>
+
+<section id="formats">
+ <h2 data-en="Formats">Formátumok</h2>
+ <p class="sub" data-en="I take on anything from a half-hour panel to a full conference day, including the preparation, the questions and keeping to the schedule.">A félórás paneltől az egész napos konferenciáig vállalok felkérést. A felkészülés, a kérdések összeállítása és az időbeosztás betartása is az én feladatom.</p>
+ <div class="formats">
+  <article><h3 data-en="Conference host">Konferencia-házigazda</h3><p data-en="Running a full-day programme: opening, introducing speakers, transitions, keeping to time and closing.">Az egész napos program levezetése: megnyitó, az előadók felkonferálása, átvezetések, az időrend tartása és zárás.</p></article>
+  <article><h3 data-en="Panels and round tables">Kerekasztal és panel</h3><p data-en="Moderating panellists with different views so that everyone is heard and the discussion stays on topic.">Eltérő nézőpontú résztvevők beszélgetésének vezetése úgy, hogy mindenki szóhoz jusson, és a vita a témánál maradjon.</p></article>
+  <article><h3 data-en="On-stage interview and Q&amp;A">Színpadi interjú és Q&amp;A</h3><p data-en="An on-stage conversation with a speaker, in Hungarian or English, including questions from the audience.">Beszélgetés egy előadóval a színpadon, magyarul vagy angolul, a közönség kérdéseivel együtt.</p></article>
+  <article><h3 data-en="Radio and podcasts">Rádió és podcast</h3><p data-en="Radio and video podcasts, live recordings and pre-event conversations. For eight years I produced and hosted a weekly radio magazine on Rádió Café.">Rádiós és videós podcastok, élő felvételek, rendezvényt felvezető beszélgetések. Nyolc évig készítettem és vezettem heti rádiós magazint a Rádió Cafén.</p></article>
+  <article><h3 data-en="Debates and internal forums">Vitavezetés és belső fórum</h3><p data-en="Moderating professional debates, company town halls and internal strategy sessions.">Szakmai viták, vállalati town hall-ok és belső stratégiai megbeszélések moderálása.</p></article>
+  <article><h3 data-en="Training and corporate performances">Tréning és vállalati előadás</h3><p data-en="Training in moderation and public speaking, and humorous performances written for company events, for example on sales.">Tréning moderálásból és nyilvános szereplésből, valamint vállalati rendezvényekre írt humoros előadások, például értékesítési témában.</p></article>
+ </div>
+</section>
+
+<section id="topics">
+ <h2 data-en="Topics">Témák</h2>
+ <p class="sub" data-en="These are the areas where I can ask informed questions, because I have worked in them as an agency head, an education leader, an actor and an entrepreneur.">Ezeken a területeken szakmai háttérrel tudok kérdezni, mert ügynökségvezetőként, oktatási vezetőként, színészként és vállalkozóként magam is dolgoztam bennük.</p>
+ <div class="topics">
+  <article><h3 data-en="Marketing, brands, advertising">Marketing, márka, reklám</h3><ul><li data-en="brand strategy">márkastratégia</li><li data-en="creativity and business results">kreativitás és üzleti eredmény</li><li data-en="future consumers and generations">a jövő fogyasztója, generációk</li><li data-en="the media market and agencies">médiapiac és ügynökségi működés</li><li data-en="creative industries in Central Europe">kreatívipar Közép-Európában</li></ul></article>
+  <article><h3 data-en="Learning and development">Tanulás és fejlődés</h3><ul><li data-en="adult education and lifelong learning">felnőttképzés, egész életen át tartó tanulás</li><li data-en="corporate learning">vállalati képzés</li><li data-en="career change">karrierváltás</li><li data-en="design thinking and service design">design thinking és service design</li><li data-en="AI in learning">a mesterséges intelligencia a tanulásban</li></ul></article>
+  <article><h3 data-en="Film, series, theatre">Film, sorozat, színház</h3><ul><li data-en="series development and showrunning">sorozatfejlesztés, showrunneri munka</li><li data-en="acting and casting">színészet és casting</li><li data-en="the future of creative professions">a kreatív szakmák jövője</li><li data-en="culture and brand partnerships">kultúra és márkák együttműködése</li></ul></article>
+  <article><h3 data-en="Business and innovation">Vállalkozás és innováció</h3><ul><li data-en="startups and digital platforms">startupok és digitális platformok</li><li data-en="sales">értékesítés</li><li data-en="education as a business">az oktatás mint üzleti terület</li><li data-en="partnerships and collaboration">partnerségek, együttműködések</li><li data-en="Hungarian companies in international markets">magyar cégek a nemzetközi piacon</li></ul></article>
+  <article><h3 data-en="Media and content">Média és tartalom</h3><ul><li data-en="corporate podcasts and owned media">vállalati podcast és saját média</li><li data-en="communication and PR">kommunikáció és PR</li><li data-en="public speaking">nyilvános szereplés</li><li data-en="ethics in communication">szakmai etika a kommunikációban</li><li data-en="pricing and communicating value">árazás és értékkommunikáció</li></ul></article>
+ </div>
+</section>
+
+<section id="work">
+ <h2 data-en="Selected work">Referenciák</h2>
+ <p class="sub" data-en="A selection from the events, programmes and productions I have worked on.">Válogatás a referenciáimból: rendezvények, műsorok és produkciók, amelyekben dolgoztam.</p>
+ <div class="rows" id="rows"></div>
+ <div class="gallery">
+  <div class="track" id="track" tabindex="0" aria-label="Fotók">
+   <figure><img src="img/stage-cohosts.jpg" alt="Bombera Krisztina és Gosztonyi Csaba a THE SHIFT 2026 színpadán" data-en-alt="Krisztina Bombera and Csaba Gosztonyi on stage at THE SHIFT 2026" loading="lazy"><figcaption data-en="THE SHIFT 2026, Eiffel Art Studios – co-hosting with Krisztina Bombera">THE SHIFT 2026, Eiffel Műhelyház – társműsorvezetés Bombera Krisztinával</figcaption></figure>
+   <figure><img src="img/stage-wide.jpg" alt="A THE SHIFT 2026 főszínpada a két házigazdával" data-en-alt="The main stage of THE SHIFT 2026 with both hosts" loading="lazy"><figcaption data-en="The main stage, 600 people in the room">A főszínpad, 600 fős közönséggel</figcaption></figure>
+   <figure><img src="img/mediafuture-studio.jpg" alt="Beszélgetés a MediaFuture stúdiójában Mérő Ádámmal és Varga Gáborral" data-en-alt="Conversation in the MediaFuture studio with Ádám Mérő and Gábor Varga" loading="lazy"><figcaption data-en="MediaFuture – Meet the Future: live podcast before THE SHIFT">MediaFuture – Meet the Future: élő podcast a THE SHIFT előtt</figcaption></figure>
+   <figure><img src="img/brussels-conference.jpg" alt="Gosztonyi Csaba névtáblája egy brüsszeli konferencia pódiumán, háttérben a teli konferenciaterem" data-en-alt="Csaba Gosztonyi’s name card on the podium of a conference in Brussels, with a full conference hall behind" loading="lazy"><figcaption data-en="International conference in Brussels – view from the podium">Nemzetközi konferencia Brüsszelben – kilátás a pódiumról</figcaption></figure>
+   <figure><img src="img/mome-business-community.jpg" alt="Gosztonyi Csaba előadást tart a MOME Business Community rendezvényén" data-en-alt="Csaba Gosztonyi speaking at a MOME Business Community event" loading="lazy"><figcaption data-en="MOME Business Community – talk on customer-centricity">MOME Business Community – előadás az ügyfélközpontúságról</figcaption></figure>
+   <figure><img src="img/shift-speaker-card.jpg" alt="THE SHIFT 2026 beharangozó kártya" data-en-alt="THE SHIFT 2026 speaker card" loading="lazy"><figcaption data-en="THE SHIFT 2026 speaker card">THE SHIFT 2026 beharangozó</figcaption></figure>
+   <figure><img src="img/design-your-self-studio.jpg" alt="A Design Your Self podcast stúdiója" data-en-alt="The Design Your Self podcast studio" loading="lazy"><figcaption data-en="Design Your Self – the studio of the MOME Open video podcast">Design Your Self – a MOME Open videós podcastjának stúdiója</figcaption></figure>
+  </div>
+  <div class="gnav"><button class="prev" aria-label="Előző fotó" data-en-label="Previous photo"></button><button class="next" aria-label="Következő fotó" data-en-label="Next photo"></button></div>
+ </div>
+</section>
+
+<section id="approach">
+ <h2 data-en="Background and style">Háttér és stílus</h2>
+ <div class="split">
+  <figure><img src="img/cohosts-bombera.jpg" alt="Gosztonyi Csaba a THE SHIFT 2026-on" data-en-alt="Csaba Gosztonyi at THE SHIFT 2026" loading="lazy"></figure>
+  <div>
+   <p data-en="I have run an advertising agency, co-founded a startup, edited a trade journal, hosted a radio show for eight years, and now lead MOME Open School. I know marketing, media and education well, and I speak the professional language of the people on stage.">Vezettem reklámügynökséget, társalapítója voltam egy startupnak, szerkesztettem szakmai lapot, nyolc évig vezettem rádióműsort, ma pedig a MOME Open School igazgatója vagyok. A marketing, a média és az oktatás témáiban otthonosan mozgok, és a színpadon ülők szakmai nyelvét is beszélem.</p>
+   <ul class="points">
+    <li><b data-en="Style">Stílus</b><span data-en="My tone is relaxed and often humorous, which puts both speakers and audience at ease. Serious subjects still get the attention they need.">Könnyed, gyakran humoros hangon vezetek, ami a vendégeknek és a közönségnek is segít feloldódni. A komoly témákat ettől még komolyan kezelem.</span></li>
+    <li><b data-en="Stage experience and improvisation">Színpadi rutin és improvizáció</b><span data-en="I have been hosting events since 2000, and for nearly twenty years I have also worked as an actor in theatre, film and television. This experience helps me respond quickly and calmly when something unexpected happens live.">2000 óta moderálok, és közel húsz éve színészként is dolgozom színházban, filmben és televízióban. Ez a gyakorlat segít abban, hogy élő helyzetben gyorsan és nyugodtan reagáljak a váratlan fordulatokra.</span></li>
+    <li><b data-en="Industry background">Szakmai háttér</b><span data-en="I have worked in advertising and media since 1998, as a trade journalist, radio host and agency head. I have been a Golden Drum ambassador since 2002 and was inducted into the festival’s Hall of Fame in 2017.">1998 óta dolgozom a reklám- és médiaszakmában: szaklapszerkesztőként, rádiós műsorvezetőként és ügynökségvezetőként. 2002 óta a Golden Drum nagykövete vagyok, 2017-ben beválasztottak a fesztivál Hall of Fame-jébe.</span></li>
+    <li><b data-en="Two languages">Két nyelv</b><span data-en="I moderate fluently in English too, with international speakers and in bilingual programmes alike.">Angolul is folyékonyan vezetek beszélgetést, nemzetközi előadókkal és kétnyelvű programokban egyaránt.</span></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section id="process">
+ <h2 data-en="How I work">Munkamenet</h2>
+ <ol class="steps">
+  <li><b data-en="Briefing">Egyeztetés</b><p data-en="A short call about the purpose of the event, the audience, the participants and the tone you have in mind.">Rövid beszélgetés a rendezvény céljáról, a közönségről, a résztvevőkről és a kívánt hangnemről.</p></li>
+  <li><b data-en="Preparation">Felkészülés</b><p data-en="Background research on the participants, a draft set of questions and, where needed, a briefing with the panellists.">Háttéranyag a résztvevőkről, kérdésvázlat, és ha szükséges, előzetes egyeztetés a panelistákkal.</p></li>
+  <li><b data-en="On the day">A rendezvényen</b><p data-en="Moderation, timekeeping and audience involvement suited to the format, for example statement cards or audience questions.">Moderálás, időkezelés és a közönség bevonása a formátumnak megfelelően, például állításkártyákkal vagy közönségkérdésekkel.</p></li>
+  <li><b data-en="Afterwards">Utána</b><p data-en="Brief feedback to the organisers and, on request, a short summary for the event’s communications.">Rövid visszajelzés a szervezőknek, igény esetén összefoglaló a rendezvény kommunikációjához.</p></li>
+ </ol>
+</section>
+
+<section id="inquiry">
+ <div>
+  <h2 data-en="Request a quote">Ajánlatkérés</h2>
+  <p data-en="Send me the date, format and expected audience of your event, and I will get back to you shortly with availability and a quote.">Az esemény időpontja, formátuma és várható közönsége alapján rövid időn belül válaszolok, és küldöm az ajánlatot.</p>
+  <p class="privacy" data-en="You can also email me:">E-mailben is elérhető vagyok:</p>
+  <a class="mail" href="mailto:contact@csabagosztonyi.com?subject=Moder%C3%A1l%C3%A1s%20%E2%80%93%20aj%C3%A1nlatk%C3%A9r%C3%A9s">contact@csabagosztonyi.com</a>
+ </div>
+ <form id="form" action="https://formsubmit.co/contact@csabagosztonyi.com" method="POST">
+  <input type="hidden" name="_subject" value="Moderálás – ajánlatkérés (csabagosztonyi.com/moderator)">
+  <input type="hidden" name="_template" value="table">
+  <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <div class="frow">
+   <label><span data-en="Name">Név</span><input id="f-name" name="name" required autocomplete="name"></label>
+   <label><span>E-mail</span><input id="f-email" name="email" type="email" required autocomplete="email"></label>
+  </div>
+  <label><span data-en="Organisation / event">Szervezet / esemény</span><input id="f-org" name="organisation" autocomplete="organization"></label>
+  <div class="frow">
+   <label><span data-en="Format">Formátum</span>
+    <select id="f-type" name="format">
+     <option data-en="Conference host">Konferencia-házigazda</option>
+     <option data-en="Round table / panel">Kerekasztal / panel</option>
+     <option data-en="On-stage interview / Q&amp;A">Színpadi interjú / Q&amp;A</option>
+     <option data-en="Podcast / live talk">Podcast / élő beszélgetés</option>
+     <option data-en="Debate / internal forum">Vitavezetés / belső fórum</option>
+     <option data-en="Training / corporate performance">Tréning / vállalati előadás</option>
+     <option data-en="Something else">Más</option>
+    </select></label>
+   <label><span data-en="Date">Dátum</span><input id="f-date" name="date" type="date"></label>
+  </div>
+  <div class="frow">
+   <label><span data-en="Language">Nyelv</span>
+    <select id="f-lang" name="language">
+     <option data-en="Hungarian">Magyar</option>
+     <option data-en="English">Angol</option>
+     <option data-en="Bilingual">Kétnyelvű</option>
+    </select></label>
+   <label><span data-en="Audience size">Közönség</span>
+    <select id="f-size" name="audience">
+     <option data-en="Under 50">50 fő alatt</option>
+     <option>50–200</option>
+     <option>200–500</option>
+     <option data-en="Over 500">500 fölött</option>
+     <option data-en="Online / recording">Online / felvétel</option>
+    </select></label>
+  </div>
+  <label><span data-en="Venue / city">Helyszín / város</span><input id="f-venue" name="venue" placeholder="Budapest" data-en-placeholder="Budapest, Vienna, online…"></label>
+  <label><span data-en="About the event">Az eseményről</span><textarea id="f-msg" name="message" rows="5" required></textarea></label>
+  <button type="submit" data-en="Send request">Ajánlatot kérek</button>
+  <p class="note" role="status" aria-live="polite"></p>
+  <p class="privacy"><span data-en="Your message is forwarded by email via FormSubmit.">Az üzenetet a FormSubmit szolgáltatás továbbítja e-mailben.</span> <a href="https://csabagosztonyi.com/legal.html?lang=hu#adatkezeles" data-en-href="https://csabagosztonyi.com/legal.html#privacy" data-en="Privacy notice">Adatkezelési tájékoztató</a></p>
+ </form>
+</section>
+</main>
+
+<footer>
+ <span data-en="© 2026 Csaba Gosztonyi">© 2026 Gosztonyi Csaba</span>
+ <a href="https://csabagosztonyi.com/" data-en="Acting – showreel and casting">Színészet – showreel és casting</a>
+ <a href="https://www.linkedin.com/in/csaba-gosztonyi-71b69914/" target="_blank" rel="noopener">LinkedIn</a>
+ <a href="#top" data-en="↑ Back to top">↑ Vissza az elejére</a>
+</footer>
+
+<script>
+{
+const work=[
+ {y:'2026',t:'THE SHIFT',r:['Társműsorvezető','Co-host'],
+  d:['Az év legnagyobb hazai marketing- és kommunikációs konferenciája az MRSZ és a MAKSZ szervezésében. Bombera Krisztinával vezettük az egész napos, kétnyelvű programot 600 résztvevő előtt; az előadók között volt Byron Sharp, Rishad Tobaccowala és Andrew Tindall.','The largest marketing and communications conference in Hungary that year, organised by MRSZ and MAKSZ. With Krisztina Bombera I co-hosted the full-day bilingual programme for 600 attendees; speakers included Byron Sharp, Rishad Tobaccowala and Andrew Tindall.']},
+ {y:'2026',t:['A jövő fogyasztói','The Consumers of the Future'],r:['Kerekasztal-moderátor, THE SHIFT','Panel moderator, THE SHIFT'],
+  d:['Kerekasztal a főszínpadon Nemes Z. Márió esztéta, kultúrakutató, Perjés Tamás (Kantar-Hoffmann) és Steigervald Krisztián generációkutató részvételével. A beszélgetést előre megfogalmazott állításokat tartalmazó kártyákkal vezettem.','A main-stage panel with aesthete and cultural researcher Márió Nemes Z., Tamás Perjés (Kantar-Hoffmann) and generational researcher Krisztián Steigervald, structured around prepared statement cards.'],
+  l:['https://indaplay.hu/hu/video/indaevents/the-shift-2026-gosztonyi-csaba-nemes-z-mario-perjes-tamas-steigervald-krisztian-a-jovo-fogyasztoi','Videó ↗','Video ↗']},
+ {y:'2026',t:'MediaFuture – Meet the Future',r:['Beszélgetésvezető','Host'],
+  d:['A THE SHIFT-et felvezető élő podcastbeszélgetés Mérő Ádámmal (Coca-Cola) és Varga Gáborral (ACG) a magyar szakemberek és cégek nemzetközi lehetőségeiről.','A live podcast ahead of THE SHIFT with Ádám Mérő (Coca-Cola) and Gábor Varga (ACG) on the international prospects of Hungarian professionals and companies.'],
+  l:['https://indaplay.hu/hu/video/mediafuture/meet_the_future/hazai-palya-a-vilagpiac-magyar-sikersztorik-a-regios-es-globalis-elvonalbol','Videó ↗','Video ↗']},
+ {y:'2026',t:'Freddie Öst (Snask): Make Enemies and Gain Fans',r:['Q&A-moderátor, MOME Open','Q&A moderator, MOME Open'],
+  d:['A svéd Snask ügynökség társalapítójának masterclassa a MOME Auditóriumában, közel 200 résztvevővel. A Q&A angol nyelven zajlott, és jóval hosszabbra nyúlt a tervezettnél.','A masterclass by the co-founder of the Swedish agency Snask at the MOME Auditorium, with nearly 200 attendees. The Q&A was held in English and ran well beyond the planned time.']},
+ {y:'2026–',t:'Design Your Self',r:['Podcast-társműsorvezető, MOME Open','Podcast co-host, MOME Open'],
+  d:['A MOME Open 18 részes videós podcastja a felnőttkori tanulásról, Barna Mátéval. A 32 vendég között volt Litkai Gergely, Trokán Nóra, Szabó Béla, Németh Kornél és Benczik Judit.','MOME Open’s 18-episode video podcast on adult learning, co-hosted with Máté Barna. The 32 guests included Gergely Litkai, Nóra Trokán, Béla Szabó, Kornél Németh and Judit Benczik.'],
+  l:['https://www.youtube.com/watch?v=DBhBUhqO1AE','Első epizód ↗','First episode ↗']},
+ {y:'2026',t:['Connect konferencia','Connect conference'],r:['Panelista','Panellist'],
+  d:['Résztvevőként ültem „A sikeres vállalati podcast anatómiája” című kerekasztalnál Vitézy Péter és Illés Tímea mellett.','Panellist on “The anatomy of a successful corporate podcast”, alongside Péter Vitézy and Tímea Illés.']},
+ {y:'2018–2023',t:'Action Lab Kft.',r:['Szerző, előadó','Writer and performer'],
+  d:['Helyzetkomikumra épülő előadások vállalatoknak, értékesítési témában. A jeleneteket én írtam, és szerepeltem is bennük.','Comedy performances for companies on the subject of sales, built on situational humour. I wrote the scenes and performed in them.']},
+ {y:'2010',t:['Országos Reklámkonferencia','National Advertising Conference'],r:['Stratégiai és programigazgató, MRSZ','Strategy and programme director, Hungarian Advertising Association'],
+  d:['A Magyar Reklámszövetség éves konferenciájának stratégiai és programigazgatójaként én feleltem a témákért, az előadókért és a kerekasztalokért.','As strategy and programme director of the Hungarian Advertising Association’s annual conference, I was responsible for its themes, speakers and panels.']},
+ {y:'2007–2009',t:['Egri Reklám és Marketing Konferencia','Eger Advertising and Marketing Conference'],r:['Levezető elnök','Conference chair'],
+  d:['Három egymást követő évben voltam a konferencia levezető elnöke.','I chaired the conference for three consecutive years.']},
+ {y:'2003–2011',t:'Reklámvilág',r:['Producer, szerkesztő, műsorvezető, Rádió Café 98.6','Producer, editor and host, Rádió Café 98.6'],
+  d:['Az első nagyközönségnek szóló marketingkommunikációs rádiómagazin. A heti műsor nyolc évig, a rádió megszűnéséig volt adásban; a PRBK szakmai vezetésével és szerkesztésében készült, R. Nagy Andrással vezettük. Vendégeink között volt Dan Wieden, David Droga és Trevor Beattie, a Reklámhétről pedig helyszíni különkiadásokat készítettünk.','The first marketing communications radio magazine aimed at a general audience. The weekly show ran for eight years, until the station closed; it was produced and edited by PRBK, and I co-hosted it with András R. Nagy. Guests included Dan Wieden, David Droga and Trevor Beattie, and we broadcast live specials from Advertising Week.'],
+  l:['https://port.hu/adatlap/film/tv/reklamvilag-reklamvilag/movie-71388','PORT.hu adatlap ↗','PORT.hu listing ↗']},
+ {y:['2000-es évek','2000s'],t:['Tréningek és belső rendezvények médiacégeknek','Training and internal events for media companies'],r:['Tréner, moderátor','Trainer and moderator'],
+  d:['Médiacégek belső rendezvényein vezettem kerekasztal-beszélgetéseket, tartottam moderálási tréninget, és felkészítettem a munkatársakat a nyilvános szereplésre.','At internal events of media companies I moderated panel discussions, ran moderation training and prepared staff for public appearances.']},
+ {y:'2002–2004',t:['Médiafigyelő-konferenciák','Médiafigyelő conferences'],r:['Programigazgató, Sanoma','Programme director, Sanoma'],
+  d:['A Kreatívnál töltött évek után a Sanoma kéthetente megjelenő szaklapja, a Médiafigyelő konferenciáinak szakmai programját szerveztem. Ennek keretében járt Magyarországon Dan Wieden, a Wieden+Kennedy társalapítója, a Nike „Just Do It” szlogenjének szerzője.','After my years at Kreatív, I organised the conference programme of Médiafigyelő, Sanoma’s fortnightly trade magazine. Through these conferences Dan Wieden, co-founder of Wieden+Kennedy and author of Nike’s “Just Do It” line, came to Hungary.']},
+ {y:['2002 óta','Since 2002'],t:'Golden Drum, EFFIE, SME',r:['Előadó, moderátor, zsűritag','Speaker, moderator, jury member'],
+  d:['Rendszeresen szerepelek előadóként, moderátorként és zsűritagként hazai és nemzetközi szakmai rendezvényeken. Én vezettem a budapesti Golden Drum-roadshow-kat és több vidéki szakmai eseményt. Magyarként elsőként tartottam előadást a Golden Drum fesztiválon, 2017-ben pedig beválasztottak a Hall of Fame-be.','I regularly appear as a speaker, moderator and jury member at Hungarian and international industry events. I hosted the Golden Drum road shows in Budapest and several events in other Hungarian cities, was the first Hungarian to speak at the Golden Drum festival, and was inducted into its Hall of Fame in 2017.'],
+  l:['https://goldendrum.com/hall-of-fame/csaba-gosztonyi-hall-of-fame','Golden Drum Hall of Fame ↗','Golden Drum Hall of Fame ↗']}
+];
+const tx=(v,en)=>Array.isArray(v)?v[en?1:0]:v;
+const rows=document.getElementById('rows');
+const draw=en=>{rows.innerHTML=work.map(w=>`<div class="row"><time>${tx(w.y,en)}</time><div><strong>${tx(w.t,en)}</strong><em>${tx(w.r,en)}</em></div><div><p>${tx(w.d,en)}</p>${w.l?`<a href="${w.l[0]}" target="_blank" rel="noopener">${en?w.l[2]:w.l[1]}</a>`:''}</div></div>`).join('')};
+
+const all=s=>[...document.querySelectorAll(s)];
+all('[data-en]').forEach(e=>e.dataset.hu=e.innerHTML);
+const attrs=[['enLabel','aria-label'],['enAlt','alt'],['enPlaceholder','placeholder'],['enHref','href']];
+all('[data-en-label],[data-en-alt],[data-en-placeholder],[data-en-href]').forEach(e=>attrs.forEach(([k,a])=>{if(e.dataset[k]!==undefined)e.dataset['hu'+k.slice(2)]=e.getAttribute(a)||''}));
+const setLang=l=>{
+ const en=l==='en';document.documentElement.lang=l;
+ document.title=en?'Csaba Gosztonyi – moderator and host':'Gosztonyi Csaba – moderátor és házigazda';
+ all('[data-en]').forEach(e=>e.innerHTML=en?e.dataset.en:e.dataset.hu);
+ all('[data-en-label],[data-en-alt],[data-en-placeholder],[data-en-href]').forEach(e=>attrs.forEach(([k,a])=>{if(e.dataset[k]!==undefined)e.setAttribute(a,en?e.dataset[k]:e.dataset['hu'+k.slice(2)])}));
+ all('.langs button').forEach(b=>b.setAttribute('aria-pressed',b.lang===l));
+ draw(en);
+ try{localStorage.setItem('moderator-lang',l)}catch{}
+};
+all('.langs button').forEach(b=>b.onclick=()=>setLang(b.lang));
+let start='hu';try{start=new URLSearchParams(location.search).get('lang')||localStorage.getItem('moderator-lang')||'hu'}catch{}
+setLang(start==='en'?'en':'hu');
+
+const bar=document.getElementById('bar');
+const onScroll=()=>bar.classList.toggle('solid',scrollY>40);addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+const track=document.getElementById('track'),figs=[...track.children];
+const step=d=>{const x=track.scrollLeft,cur=figs.findIndex(f=>f.offsetLeft-track.offsetLeft>=x-5);const i=Math.max(0,Math.min(figs.length-1,(cur<0?figs.length-1:cur)+d));track.scrollTo({left:figs[i].offsetLeft-track.offsetLeft,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
+document.querySelector('.gnav .prev').onclick=()=>step(-1);
+document.querySelector('.gnav .next').onclick=()=>step(1);
+track.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+
+const f=document.getElementById('form'),note=f.querySelector('.note'),btn=f.querySelector('button');
+f.addEventListener('submit',async e=>{
+ e.preventDefault();if(f._honey.value)return;
+ const hu=document.documentElement.lang==='hu';btn.disabled=true;note.textContent=hu?'Küldés…':'Sending…';
+ try{
+  const r=await fetch('https://formsubmit.co/ajax/'+f.action.split('/').pop(),{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(f)))});
+  const d=await r.json().catch(()=>({}));
+  if(!r.ok||String(d.success)==='false')throw 0;
+  f.reset();note.textContent=hu?'Köszönöm, az üzenet megérkezett. Hamarosan jelentkezem.':'Thank you, your message has arrived. I will be in touch soon.';
+ }catch{note.textContent=hu?'Az üzenetet nem sikerült elküldeni. E-mailben a contact@csabagosztonyi.com címen érhető el.':'The message could not be sent. Please email contact@csabagosztonyi.com.'}
+ finally{btn.disabled=false}
+});
+}
+</script>
+</body>
+</html>
