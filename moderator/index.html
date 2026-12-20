@@ -172,6 +172,35 @@ form button:disabled{opacity:.6}
 .privacy{font-size:13px;color:var(--muted);margin:0}
 .privacy a{text-decoration:underline;text-underline-offset:3px}
 
+/* Name strip */
+#clients{padding:clamp(28px,3vw,40px) var(--pad);display:flex;flex-wrap:wrap;align-items:baseline;gap:14px 40px;background:#090909}
+#clients p{margin:0;font-size:13px;letter-spacing:.04em;color:var(--muted);flex:none}
+#clients ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 30px}
+#clients li{font:clamp(22px,1.9vw,30px)/1.2 var(--serif);color:#cfc9be;letter-spacing:-.01em;white-space:nowrap}
+
+/* Full-width photo between sections */
+.bleed{border-top:1px solid var(--line)}
+.bleed img{width:100%;height:clamp(300px,46vw,680px);object-fit:cover;object-position:50% 38%}
+.bleed figcaption{padding:0 var(--pad);margin:12px 0 0;max-width:none}
+
+/* Topics as tag rows */
+.tagrows{border-top:1px solid var(--line)}
+.tagrow{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:10px 32px;padding:20px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.tagrow h3{font-size:clamp(24px,2vw,30px);line-height:1.1;color:var(--gold)}
+.tagrow ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.tagrow li{font-size:15px;line-height:1.3;color:var(--text);border:1px solid #3a3936;padding:7px 12px}
+
+/* More work: collapsible */
+.allrows summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:12px;min-height:52px;margin-top:18px;color:var(--gold);font-size:15px;letter-spacing:.04em}
+.allrows summary::-webkit-details-marker{display:none}
+.allrows summary:after{content:"+";font-size:20px;line-height:1}
+.allrows[open] summary{display:none}
+.allrows .rows{border-top:0}
+
+/* Portrait next to the form */
+.portrait{margin-top:clamp(32px,4vw,56px);max-width:340px}
+.portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%}
+
 footer{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;padding:32px var(--pad);border-top:1px solid var(--line);font-size:13px;letter-spacing:.04em;color:var(--muted)}
 
 @media(max-width:1023px){
@@ -182,6 +211,9 @@ footer{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;p
  nav{display:none}
  #top{grid-template-columns:1fr;min-height:0;padding-top:104px;gap:36px}
  #top figure img{aspect-ratio:4/3;object-position:62% 40%}
+ #top figure{order:-1}
+ .tagrow{grid-template-columns:1fr}
+ .portrait{max-width:280px}
  .feature,.split,#inquiry{grid-template-columns:1fr}
  .feature.flip>figure{order:0}
  .row{grid-template-columns:5.5em minmax(0,1fr)}
@@ -227,6 +259,19 @@ footer{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;p
   </div>
  </div>
  <figure><img src="img/stage-cohosts.jpg" width="800" height="568" fetchpriority="high" alt="Bombera Krisztina és Gosztonyi Csaba a THE SHIFT 2026 színpadán" data-en-alt="Krisztina Bombera and Csaba Gosztonyi on stage at THE SHIFT 2026"></figure>
+</section>
+
+<section id="clients" aria-label="Rendezvények és megbízók a referenciáimból" data-en-label="Events and clients from my references">
+ <p data-en="Events and clients from my references">Rendezvények és megbízók a referenciáimból</p>
+ <ul>
+  <li>THE SHIFT</li>
+  <li data-en="Hungarian Advertising Association">Magyar Reklámszövetség</li>
+  <li>Golden Drum</li>
+  <li>MOME</li>
+  <li>Sanoma</li>
+  <li>Media Hungary</li>
+  <li>Rádió Café</li>
+ </ul>
 </section>
 
 <section id="work">
@@ -296,9 +341,7 @@ footer{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;p
   <div class="track" id="track" tabindex="0" role="region" aria-label="Fotók" data-en-label="Photos">
    <figure><img src="img/mome-stage-solo.jpg" width="1600" height="900" loading="lazy" alt="Gosztonyi Csaba mikrofonnal a Moholy-Nagy Művészeti Egyetem színpadán" data-en-alt="Csaba Gosztonyi with a microphone on stage at the Moholy-Nagy University of Art and Design"><figcaption data-en="On stage at MOME, Budapest">A MOME színpadán</figcaption></figure>
    <figure><img src="img/cohosts-bombera.jpg" width="480" height="600" loading="lazy" alt="Gosztonyi Csaba és Bombera Krisztina mosolyogva a THE SHIFT 2026-on" data-en-alt="Csaba Gosztonyi and Krisztina Bombera smiling at THE SHIFT 2026"><figcaption data-en="With Krisztina Bombera at THE SHIFT 2026">Bombera Krisztinával a THE SHIFT 2026-on</figcaption></figure>
-   <figure><img src="img/panel-2019.jpg" width="1068" height="1600" loading="lazy" alt="Gosztonyi Csaba mikrofonnal egy kerekasztal-beszélgetésen, 2019" data-en-alt="Csaba Gosztonyi speaking with a microphone at a panel discussion, 2019"><figcaption data-en="Panel discussion, 2019">Kerekasztal-beszélgetés, 2019</figcaption></figure>
    <figure><img src="img/media-hungary.jpg" width="768" height="1024" loading="lazy" alt="Két házigazda mikrofonnal a Media Hungary konferencia színpadán" data-en-alt="Two hosts with microphones on stage at the Media Hungary conference"><figcaption data-en="Media Hungary conference">Media Hungary konferencia</figcaption></figure>
-   <figure><img src="img/stage-conversation.jpg" width="1600" height="1066" loading="lazy" alt="Gosztonyi Csaba mikrofonnal beszélget egy vendéggel a színpadon" data-en-alt="Csaba Gosztonyi with a microphone, in conversation with a guest on stage"><figcaption data-en="On-stage conversation">Színpadi beszélgetés</figcaption></figure>
    <figure><img src="img/stage-microphone.jpg" width="1600" height="1066" loading="lazy" alt="Gosztonyi Csaba mikrofonnal a közönséghez fordul" data-en-alt="Csaba Gosztonyi speaking to the audience with a microphone"><figcaption data-en="Taking questions from the audience">Kérdések a közönségtől</figcaption></figure>
    <figure><img src="img/in-conversation.jpg" width="1600" height="1065" loading="lazy" alt="Gosztonyi Csaba mikrofonnal beszélgetés közben" data-en-alt="Csaba Gosztonyi with a microphone during a conversation"><figcaption data-en="In conversation">Beszélgetés közben</figcaption></figure>
    <figure><img src="img/stage-talk.jpg" width="1086" height="724" loading="lazy" alt="Gosztonyi Csaba mikrofonnal a vetítővászon előtt" data-en-alt="Csaba Gosztonyi with a microphone in front of the projection screen"><figcaption data-en="On stage">A színpadon</figcaption></figure>
@@ -321,15 +364,17 @@ footer{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;p
  </div>
 </section>
 
+<figure class="bleed"><img src="img/stage-conversation.jpg" width="1600" height="1066" loading="lazy" alt="Gosztonyi Csaba mikrofonnal beszélget egy vendéggel a színpadon" data-en-alt="Csaba Gosztonyi with a microphone, in conversation with a guest on stage"><figcaption data-en="On-stage conversation">Színpadi beszélgetés</figcaption></figure>
+
 <section id="topics">
  <h2 data-en="Topics">Témák</h2>
  <p class="sub" data-en="These are the areas where I can ask informed questions, because I have worked in them as an agency head, an education leader, an actor and an entrepreneur.">Ezeken a területeken szakmai háttérrel tudok kérdezni, mert ügynökségvezetőként, oktatási vezetőként, színészként és vállalkozóként magam is dolgoztam bennük.</p>
- <div class="topics">
-  <article><h3 data-en="Marketing, brands, advertising">Marketing, márka, reklám</h3><ul><li data-en="brand strategy">márkastratégia</li><li data-en="creativity and business results">kreativitás és üzleti eredmény</li><li data-en="future consumers and generations">a jövő fogyasztója, generációk</li><li data-en="the media market and agencies">médiapiac és ügynökségi működés</li><li data-en="creative industries in Central Europe">kreatívipar Közép-Európában</li></ul></article>
-  <article><h3 data-en="Learning and development">Tanulás és fejlődés</h3><ul><li data-en="adult education and lifelong learning">felnőttképzés, egész életen át tartó tanulás</li><li data-en="corporate learning">vállalati képzés</li><li data-en="career change">karrierváltás</li><li data-en="design thinking and service design">design thinking és service design</li><li data-en="AI in learning">a mesterséges intelligencia a tanulásban</li></ul></article>
-  <article><h3 data-en="Film, series, theatre">Film, sorozat, színház</h3><ul><li data-en="series development and showrunning">sorozatfejlesztés, showrunneri munka</li><li data-en="acting and casting">színészet és casting</li><li data-en="the future of creative professions">a kreatív szakmák jövője</li><li data-en="culture and brand partnerships">kultúra és márkák együttműködése</li></ul></article>
-  <article><h3 data-en="Business and innovation">Vállalkozás és innováció</h3><ul><li data-en="startups and digital platforms">startupok és digitális platformok</li><li data-en="sales">értékesítés</li><li data-en="education as a business">az oktatás mint üzleti terület</li><li data-en="partnerships and collaboration">partnerségek, együttműködések</li><li data-en="Hungarian companies in international markets">magyar cégek a nemzetközi piacon</li></ul></article>
-  <article><h3 data-en="Media and content">Média és tartalom</h3><ul><li data-en="corporate podcasts and owned media">vállalati podcast és saját média</li><li data-en="communication and PR">kommunikáció és PR</li><li data-en="public speaking">nyilvános szereplés</li><li data-en="ethics in communication">szakmai etika a kommunikációban</li><li data-en="pricing and communicating value">árazás és értékkommunikáció</li></ul></article>
+ <div class="tagrows">
+  <div class="tagrow"><h3 data-en="Marketing, brands, advertising">Marketing, márka, reklám</h3><ul><li data-en="brand strategy">márkastratégia</li><li data-en="creativity and business results">kreativitás és üzleti eredmény</li><li data-en="future consumers and generations">a jövő fogyasztója, generációk</li><li data-en="the media market and agencies">médiapiac és ügynökségi működés</li><li data-en="creative industries in Central Europe">kreatívipar Közép-Európában</li></ul></div>
+  <div class="tagrow"><h3 data-en="Learning and development">Tanulás és fejlődés</h3><ul><li data-en="adult education and lifelong learning">felnőttképzés, egész életen át tartó tanulás</li><li data-en="corporate learning">vállalati képzés</li><li data-en="career change">karrierváltás</li><li data-en="design thinking and service design">design thinking és service design</li><li data-en="AI in learning">a mesterséges intelligencia a tanulásban</li></ul></div>
+  <div class="tagrow"><h3 data-en="Film, series, theatre">Film, sorozat, színház</h3><ul><li data-en="series development and showrunning">sorozatfejlesztés, showrunneri munka</li><li data-en="acting and casting">színészet és casting</li><li data-en="the future of creative professions">a kreatív szakmák jövője</li><li data-en="culture and brand partnerships">kultúra és márkák együttműködése</li></ul></div>
+  <div class="tagrow"><h3 data-en="Business and innovation">Vállalkozás és innováció</h3><ul><li data-en="startups and digital platforms">startupok és digitális platformok</li><li data-en="sales">értékesítés</li><li data-en="education as a business">az oktatás mint üzleti terület</li><li data-en="partnerships and collaboration">partnerségek, együttműködések</li><li data-en="Hungarian companies in international markets">magyar cégek a nemzetközi piacon</li></ul></div>
+  <div class="tagrow"><h3 data-en="Media and content">Média és tartalom</h3><ul><li data-en="corporate podcasts and owned media">vállalati podcast és saját média</li><li data-en="communication and PR">kommunikáció és PR</li><li data-en="public speaking">nyilvános szereplés</li><li data-en="ethics in communication">szakmai etika a kommunikációban</li><li data-en="pricing and communicating value">árazás és értékkommunikáció</li></ul></div>
  </div>
 </section>
 
@@ -369,6 +414,10 @@ footer{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;p
    <div><p data-en="I put together the programme for the Hungarian Advertising Association’s annual conference, from choosing topics to inviting speakers.">A Magyar Reklámszövetség éves konferenciáján én feleltem a szakmai programért, a témaválasztástól az előadók meghívásáig.</p></div>
    <!-- Korábbi kredit: témák, előadók és kerekasztalok. -->
   </div>
+ </div>
+ <details class="allrows">
+  <summary data-en="Show all (5 more)">Mutasd mindet (még 5)</summary>
+  <div class="rows">
   <div class="row">
    <time>2007–2009</time>
    <div><strong data-en="Eger Advertising and Marketing Conference">Egri Reklám és Marketing Konferencia</strong><span class="role" data-en="Conference chair">Levezető elnök</span></div>
@@ -399,7 +448,8 @@ footer{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;p
    <a href="https://goldendrum.com/hall-of-fame/csaba-gosztonyi-hall-of-fame" target="_blank" rel="noopener">Golden Drum Hall of Fame ↗</a></div>
    <!-- Korábbi kredit: több vidéki szakmai esemény levezetése; rendszeres előadó, moderátor és zsűritag hazai és nemzetközi szakmai rendezvényeken. -->
   </div>
- </div>
+  </div>
+ </details>
 </section>
 
 <section id="process">
@@ -418,6 +468,7 @@ footer{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;p
   <p data-en="If you have a date, start with that. Tell me a little about the event and what you’d like me to do. I’ll get back to you with my availability and fee.">Ha már van időpont, kezdd azzal. Aztán írd meg pár mondatban, mit szerveztek, és mire kérnétek fel. Megnézem, hogy ráérek-e, és küldök ajánlatot.</p>
   <p class="mailq" data-en="Prefer to email me?">Inkább e-mailt írnál?</p>
   <a class="mail" href="mailto:contact@csabagosztonyi.com?subject=Moder%C3%A1l%C3%A1s%20%E2%80%93%20aj%C3%A1nlatk%C3%A9r%C3%A9s" data-en-href="mailto:contact@csabagosztonyi.com?subject=Event%20hosting%20enquiry">contact@csabagosztonyi.com</a>
+  <figure class="portrait"><img src="img/panel-2019.jpg" width="1068" height="1600" loading="lazy" alt="Gosztonyi Csaba mikrofonnal egy kerekasztal-beszélgetésen, 2019" data-en-alt="Csaba Gosztonyi speaking with a microphone at a panel discussion, 2019"></figure>
  </div>
  <form id="form" action="https://formsubmit.co/contact@csabagosztonyi.com" method="POST">
   <input type="hidden" name="_subject" value="Moderálás – ajánlatkérés (csabagosztonyi.com/moderator)">
@@ -436,7 +487,7 @@ footer{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;p
     <div class="frow">
      <label><span data-en="What do you have in mind?">Mire kérnél fel?</span>
       <select id="f-type" name="format">
-       <option value="" data-en="To be confirmed">Még nem tudom</option>
+       <option value="" selected disabled hidden data-en="Select">Válassz</option>
        <option data-en="Conference host">Konferencia-házigazda</option>
        <option data-en="Round table / panel">Kerekasztal / panel</option>
        <option data-en="On-stage interview / Q&amp;A">Színpadi interjú / Q&amp;A</option>
@@ -447,7 +498,7 @@ footer{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;p
       </select></label>
      <label><span data-en="Event language">A rendezvény nyelve</span>
       <select id="f-lang" name="language">
-       <option value="" data-en="To be confirmed">Még nem tudom</option>
+       <option value="" selected disabled hidden data-en="Select">Válassz</option>
        <option data-en="Hungarian">Magyar</option>
        <option data-en="English">Angol</option>
        <option data-en="Bilingual">Kétnyelvű</option>
@@ -456,7 +507,7 @@ footer{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;p
     <div class="frow">
      <label><span data-en="Audience size">Várható létszám</span>
       <select id="f-size" name="audience">
-       <option value="" data-en="To be confirmed">Még nem tudom</option>
+       <option value="" selected disabled hidden data-en="Select">Válassz</option>
        <option data-en="Under 50">50 fő alatt</option>
        <option>50–199</option>
        <option>200–500</option>
