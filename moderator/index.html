@@ -179,8 +179,14 @@ form button:disabled{opacity:.6}
 #clients li{font:clamp(22px,1.9vw,30px)/1.2 var(--serif);color:#cfc9be;letter-spacing:-.01em;white-space:nowrap}
 
 /* Full-width photo between sections */
+.feature.duo{grid-template-columns:minmax(0,1fr);gap:clamp(24px,2.5vw,36px)}
+.shots,.pair{display:grid;grid-template-columns:minmax(0,1.424fr) minmax(0,.8fr);column-gap:clamp(20px,2.4vw,36px)}
+.feature .shots img{aspect-ratio:1058/743}
+.feature .shots .tall img{aspect-ratio:4/5;object-position:50% 79%}
+.pair .job{border-top:0;padding-top:0;margin-top:0;max-width:600px}
+.pair .who{grid-column:1/-1}
 .bleed{border-top:1px solid var(--line)}
-.bleed img{width:100%;height:clamp(300px,46vw,680px);object-fit:cover;object-position:50% 38%}
+.bleed img{width:100%;height:clamp(300px,46vw,680px);object-fit:cover;object-position:50% 45%}
 .bleed figcaption{padding:0 var(--pad);margin:12px 0 0;max-width:none}
 
 /* Topics as tag rows */
@@ -216,6 +222,7 @@ footer{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;p
  .portrait{max-width:280px}
  .feature,.split,#inquiry{grid-template-columns:1fr}
  .feature.flip>figure{order:0}
+ .shots,.pair{grid-template-columns:minmax(0,1fr);row-gap:28px}
  .row{grid-template-columns:5.5em minmax(0,1fr)}
  .row>div:last-child{grid-column:2}
  .split figure{max-width:560px}
@@ -277,9 +284,12 @@ footer{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;p
 <section id="work">
  <h2 data-en="On stage and on air">Színpadon és adásban</h2>
 
- <div class="feature">
-  <figure><img src="img/stage-wide.jpg" width="800" height="561" loading="lazy" alt="A THE SHIFT 2026 főszínpada a két házigazdával" data-en-alt="The main stage of THE SHIFT 2026 with both hosts"><figcaption data-en="THE SHIFT 2026, main stage · Eiffel Art Studios, Budapest">THE SHIFT 2026, főszínpad · Eiffel Műhelyház, Budapest</figcaption></figure>
-  <div>
+ <div class="feature duo">
+  <div class="shots">
+   <figure><img src="img/shift-stage.jpg" width="1058" height="743" loading="lazy" alt="A THE SHIFT 2026 főszínpada a két házigazdával" data-en-alt="The main stage of THE SHIFT 2026 with both hosts"><figcaption data-en="THE SHIFT 2026, main stage · Eiffel Art Studios, Budapest">THE SHIFT 2026, főszínpad · Eiffel Műhelyház, Budapest</figcaption></figure>
+   <figure class="tall"><img src="img/shift-moderator.jpg" width="619" height="1270" loading="lazy" alt="Gosztonyi Csaba a THE SHIFT 2026 színpadán, kártyákkal a kezében; a kivetítőn a neve és a Moderátor felirat" data-en-alt="Csaba Gosztonyi on stage at THE SHIFT 2026, holding cue cards; the screen shows his name and the word Moderator"><figcaption data-en="Moderating the panel at THE SHIFT 2026">Kerekasztal moderálása a THE SHIFT 2026-on</figcaption></figure>
+  </div>
+  <div class="pair">
    <article class="job">
     <time>2026</time>
     <h3>THE SHIFT</h3>
@@ -339,6 +349,8 @@ footer{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;p
 
  <div class="gallery">
   <div class="track" id="track" tabindex="0" role="region" aria-label="Fotók" data-en-label="Photos">
+   <figure><img src="img/shift-audience.jpg" width="1092" height="719" loading="lazy" alt="A THE SHIFT 2026 közönsége a nézőtéren" data-en-alt="The audience at THE SHIFT 2026"><figcaption data-en="The audience at THE SHIFT 2026">A THE SHIFT 2026 közönsége</figcaption></figure>
+   <figure><img src="img/stage-conversation.jpg" width="1600" height="1066" loading="lazy" alt="Gosztonyi Csaba mikrofonnal beszélget egy vendéggel a színpadon" data-en-alt="Csaba Gosztonyi with a microphone, in conversation with a guest on stage"><figcaption data-en="On-stage conversation">Színpadi beszélgetés</figcaption></figure>
    <figure><img src="img/mome-stage-solo.jpg" width="1600" height="900" loading="lazy" alt="Gosztonyi Csaba mikrofonnal a Moholy-Nagy Művészeti Egyetem színpadán" data-en-alt="Csaba Gosztonyi with a microphone on stage at the Moholy-Nagy University of Art and Design"><figcaption data-en="On stage at MOME, Budapest">A MOME színpadán</figcaption></figure>
    <figure><img src="img/cohosts-bombera.jpg" width="480" height="600" loading="lazy" alt="Gosztonyi Csaba és Bombera Krisztina mosolyogva a THE SHIFT 2026-on" data-en-alt="Csaba Gosztonyi and Krisztina Bombera smiling at THE SHIFT 2026"><figcaption data-en="With Krisztina Bombera at THE SHIFT 2026">Bombera Krisztinával a THE SHIFT 2026-on</figcaption></figure>
    <figure><img src="img/media-hungary.jpg" width="768" height="1024" loading="lazy" alt="Két házigazda mikrofonnal a Media Hungary konferencia színpadán" data-en-alt="Two hosts with microphones on stage at the Media Hungary conference"><figcaption data-en="Media Hungary conference">Media Hungary konferencia</figcaption></figure>
@@ -364,7 +376,7 @@ footer{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;p
  </div>
 </section>
 
-<figure class="bleed"><img src="img/stage-conversation.jpg" width="1600" height="1066" loading="lazy" alt="Gosztonyi Csaba mikrofonnal beszélget egy vendéggel a színpadon" data-en-alt="Csaba Gosztonyi with a microphone, in conversation with a guest on stage"><figcaption data-en="On-stage conversation">Színpadi beszélgetés</figcaption></figure>
+<figure class="bleed"><img src="img/shift-theatre.jpg" width="1118" height="702" loading="lazy" alt="A THE SHIFT 2026 telt nézőtere, a színpadon a két házigazda" data-en-alt="The full auditorium at THE SHIFT 2026, with both hosts on stage"><figcaption data-en="THE SHIFT 2026, Eiffel Art Studios, Budapest">THE SHIFT 2026, Eiffel Műhelyház, Budapest</figcaption></figure>
 
 <section id="topics">
  <h2 data-en="Topics">Témák</h2>
