@@ -40,9 +40,9 @@ r('<a class="lang" href="/adult-learning/" hreflang="en" lang="en">English</a>',
 
 # opening
 r('<h1>Jövőszorongásból kreatív energia: tanulással.</h1>', '<h1>Turn future anxiety into creative energy: learn.</h1>')
-r('Gosztonyi Csaba vagyok, felnőttképzéssel foglalkozom. Arról írok és beszélek, miért és mit érdemes felnőttként tanulni, hogyan fér bele az életünkbe, és megéri-e.',
-  'I’m Csaba Gosztonyi, and I work in adult education. I write and speak about why and what to learn as an adult, how to fit it into your life, and whether it pays off.')
-r('2021 óta a Moholy-Nagy Művészeti Egyetem felnőttképzését, a MOME Opent építem.', 'Since 2021 I have been building MOME Open, the adult education arm of Moholy-Nagy University of Art and Design in Budapest.')
+r('Gosztonyi Csaba vagyok. Nemcsak dolgozom a felnőttképzésben, hiszek is benne, mert szerintem ez a jövő kulcsa. Arról írok és beszélek, miért és mit érdemes felnőttként tanulni, hogyan fér bele az életünkbe, és megéri-e.',
+  'I’m Csaba Gosztonyi. I don’t just work in adult education, I believe in it, because I think it’s the key to the future. I write and speak about why and what to learn as an adult, how to fit it into your life, and whether it pays off.')
+r('A kreatív kultúra, a tanulás és az üzlet metszetében dolgozom. 2021 óta a Moholy-Nagy Művészeti Egyetem felnőttképzését, a MOME Opent építem.', 'I work where creative culture, learning and business meet. Since 2021 I have been building MOME Open, the adult education arm of Moholy-Nagy University of Art and Design in Budapest.')
 r('Előadásra hívnál?', 'Invite me to speak')
 r('<a class="link" href="#cikkek">Elolvasom a cikkeket</a>', '<a class="link" href="#eloadasok">See the topics</a>')
 r('Gosztonyi Csaba portréja sárga kör előtt. Balról egy összegubancolt vonal fut mögé, jobbról színes formák jönnek ki belőle.',
@@ -66,16 +66,16 @@ r('Feliratkozom a Substacken</a><p>Ingyenesen olvasható.</p>', 'Read me on Subs
 # talks
 r('<h2>Miről hívhatsz beszélni?</h2>', '<h2>What I can speak about</h2>')
 r('alt="Gosztonyi Csaba mikrofonnal a kezében, vetítővászon előtt"', 'alt="Csaba Gosztonyi holding a microphone in front of a projection screen"')
-r('<b>Miért?</b><div><h3>Újra kezdőnek lenni</h3><p>26 évesen főszerkesztő voltam, 33 évesen álltam először színészként színpadra, 46 évesen mentem el életem első igazi állásinterjújára. Arról beszélek, mi visz rá valakit az újrakezdésre, mitől fél közben, és mit vihet magával abból, amit már tud.</p><p>Pályaváltóknak, HR‑eseknek, szélesebb közönségnek</p>',
-  '<b>Why?</b><div><h3>Being a beginner again</h3><p>I was an editor-in-chief at 26, first went on stage as an actor at 33, and sat my first real job interview at 46. I talk about what makes people start over, what scares them, and how much of what they know they can take with them.</p><p>For career changers, HR teams and general audiences</p>')
+r('<b>Miért?</b><div><h3>Újra kezdőnek lenni</h3><p>Kívülről minden pályaváltásom éles kanyarnak látszott, belülről egyik sem volt drámai. Arról beszélek, mi visz rá valakit az újrakezdésre, mitől fél közben, és miért téved szinte mindig, amikor azt hiszi, hogy már késő.</p><p>Pályaváltóknak, HR‑eseknek, szélesebb közönségnek</p>',
+  '<b>Why?</b><div><h3>Being a beginner again</h3><p>From the outside, every one of my career changes looked like a sharp turn. From the inside, none of them were dramatic. I talk about what makes people start over, what scares them, and why the feeling that it’s too late is almost always wrong.</p><p>For career changers, HR teams and general audiences</p>')
 r('<b>Mit?</b><div><h3>Mit tanuljunk, ha nem tudjuk, mi jön?</h3><p>A munkaadók arra számítanak, hogy a munkához kellő alapkészségek 40%-a öt éven belül megváltozik (',
   '<b>What?</b><div><h3>What should we learn when we don’t know what’s coming?</h3><p>Employers expect 40% of the core skills people need at work to change within five years (')
 r('). Melyik tudás marad akkor is használható, ha közben átalakul a szakmánk, és mit tud ehhez hozzátenni a designgondolkodás?</p><p>Cégvezetőknek, HR‑eseknek, szakmai konferenciákra</p>',
   '). Which knowledge stays useful when your profession changes around you, and what can design thinking add?</p><p>For business leaders, HR teams and industry conferences</p>')
 r('<b>Hogyan?</b><div><h3>Miért nincs a cégeknél próba?</h3><p>Egy színész hetekig hibázhat, mielőtt közönség elé áll. Egy vezető élesben tanul. Mindkét oldalt ismerem, és arról beszélek, mit lehet átvenni a színházból.</p><p>Vezetőknek, csapatoknak</p>',
   '<b>How?</b><div><h3>Why don’t companies rehearse?</h3><p>Actors get weeks to make mistakes before they face an audience. Managers learn on the job, in front of everyone. I’ve done both, and I talk about what companies can borrow from the theatre.</p><p>For leaders and teams</p>')
-r('<b>Megéri?</b><div><h3>Mikor térül meg a tanulás?</h3><p>Egy tanfolyam pénzbe és időbe kerül. Arról beszélek, mikor nyer vele az ember, mikor a cége, és mikor megy el rá hiába a pénz.</p><p>Cégvezetőknek, HR‑eseknek, oktatási rendezvényekre</p>',
-  '<b>Worth it?</b><div><h3>When does learning pay off?</h3><p>A course costs money and time. I talk about when the person gains from it, when the employer does, and when the money is wasted.</p><p>For business leaders, HR teams and education events</p>')
+r('<b>Megéri?</b><div><h3>Mikor térül meg a tanulás?</h3><p>A drága és a túlárazott nem ugyanaz: egy képzés kerülhet sokba úgy is, hogy megéri az árát. Arról beszélek, mikor nyer a tanulással az ember, mikor a cége, és mikor megy el rá hiába a pénz.</p><p>Cégvezetőknek, HR‑eseknek, oktatási rendezvényekre</p>',
+  '<b>Worth it?</b><div><h3>When does learning pay off?</h3><p>Expensive and overpriced are not the same thing: a course can cost a lot and still be worth it. I talk about when the person gains from learning, when the employer does, and when the money is wasted.</p><p>For business leaders, HR teams and education events</p>')
 r('Kerekasztalt és színpadi beszélgetést is vezetek: <a href="https://csabagosztonyi.com/moderator/">moderátori oldalam</a>.', 'I also host panels and on-stage interviews. See my <a href="https://csabagosztonyi.com/moderator/?lang=en">moderator page</a>.')
 
 # interviews
@@ -105,12 +105,19 @@ r('Az összes adás', 'All episodes')
 
 # about
 r('<h2>Rólam</h2>', '<h2>About me</h2>')
-r('Azt, hogy milyen egy szakmát elölről kezdeni, magam is többször kipróbáltam. 1998-ban a reklám- és médiaszakmában indultam: a Kreatív főszerkesztője voltam, aztán reklámügynökséget vezettem, nyolc évig pedig a Rádió Café heti marketingműsorát. Később társalapítója lettem a Szabadszínésznek, egy startupnak. Közel húsz éve színészként is dolgozom.',
-  'I know what it’s like to start a profession from scratch, because I’ve done it more than once. I began in advertising and media in 1998. I was editor-in-chief of the trade magazine Kreatív, ran an advertising agency and co-hosted a weekly marketing show on Rádió Café for eight years. Later I co-founded a start-up, Szabadszínész. I’ve also been working as an actor for nearly twenty years.')
-r('Ma a MOME Open vezetőjeként a Moholy-Nagy Művészeti Egyetem felnőttképzéseiért és szakirányú továbbképzéseiért felelek. A végzettségem magyar szakos bölcsész és tanár.',
-  'Today I lead MOME Open, where I’m responsible for adult education and postgraduate specialist programmes at Moholy-Nagy University of Art and Design. I have a degree in Hungarian language and literature and a teaching qualification.')
+r('Három világot ismerek belülről, és az érdekel, mit tanulhatnak egymástól.', 'I know three worlds from the inside, and I’m interested in what they can learn from each other.')
+r('<dt>Kreatív kultúra</dt><dd>Közel húsz éve színészként is dolgozom, és 2002 óta a Golden Drum nemzetközi reklámfesztivál magyar nagykövete vagyok.</dd>',
+  '<dt>Creative culture</dt><dd>I’ve been working as an actor for nearly twenty years, and I’ve been the Hungarian ambassador of the Golden Drum international advertising festival since 2002.</dd>')
+r('<dt>Tanulás</dt><dd>2021 óta a MOME Opent vezetem, a Moholy-Nagy Művészeti Egyetem felnőttképzését. Magyar szakos bölcsész és tanár vagyok.</dd>',
+  '<dt>Learning</dt><dd>Since 2021 I have led MOME Open, the adult education arm of Moholy-Nagy University of Art and Design. I have a degree in Hungarian language and literature and a teaching qualification.</dd>')
+r('<dt>Üzlet</dt><dd>A Kreatív szaklap főszerkesztője voltam, aztán reklámügynökséget vezettem, és társalapítója lettem egy startupnak, a Szabadszínésznek.</dd>',
+  '<dt>Business</dt><dd>I was editor-in-chief of the trade magazine Kreatív, then ran an advertising agency and co-founded a start-up, Szabadszínész.</dd>')
+r('Ha nem lenne túl nagy szó, azt mondanám, hogy a felnőttképzés evangélistája szeretnék lenni.', 'If it weren’t such a big word, I’d say I want to be an evangelist for adult learning.')
 r('Ez a saját oldalam. Amit itt és a Substacken írok, az az én véleményem, nem az egyetemé.', 'This is my own site. What I write here and on Substack is my opinion, not the university’s.')
-r('alt="Gosztonyi Csaba mikrofonnal a kezében beszélgetés közben"', 'alt="Csaba Gosztonyi holding a microphone during a conversation"')
+r('Három egymásba érő kör: kreatív kultúra, üzlet és tanulás. A közös metszetükben az áll: itt dolgozom.', 'Three overlapping circles: creative culture, business and learning. Where all three meet, it says: I work here.')
+r('y="172">Kreatív</tspan>', 'y="172">Creative</tspan>'); r('y="203">kultúra</tspan>', 'y="203">culture</tspan>')
+r('fill="#fff">Üzlet</text>', 'fill="#fff">Business</text>'); r('fill="#fff">Tanulás</text>', 'fill="#fff">Learning</text>')
+r('y="254">Itt</tspan>', 'y="254">I work</tspan>'); r('y="280">dolgozom</tspan>', 'y="280">here</tspan>')
 
 # contact and footer
 r('<h2>Előadás, interjú, beszélgetés</h2>', '<h2>Talks, interviews, panels</h2>')
