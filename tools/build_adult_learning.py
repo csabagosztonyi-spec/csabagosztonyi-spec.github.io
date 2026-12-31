@@ -42,7 +42,7 @@ r('<a class="lang" href="/adult-learning/" hreflang="en" lang="en">English</a>',
 r('<h1>Jövőszorongásból kreatív energia: tanulással.</h1>', '<h1>Turn future anxiety into creative energy: learn.</h1>')
 r('Gosztonyi Csaba vagyok, felnőttképzéssel foglalkozom. Úgy gondolom, hogy a bizonytalanságból folyamatos tanulással és képzéssel lehet eljutni a magabiztosságig, és 2027-ben ennél nincs fontosabb.',
   'I’m Csaba Gosztonyi, and I work in adult education. I think the way from uncertainty to confidence is to keep learning and training, and in 2027 nothing matters more.')
-r('Arról írok és beszélek, mit érdemes felnőttként tanulni, miért, és hogyan fér bele az életünkbe. A kreatív kultúra, a tanulás és az üzlet metszetében dolgozom, 2021 óta a Moholy-Nagy Művészeti Egyetem felnőttképzését, a MOME Opent vezetem.', 'I write and speak about what is worth learning as an adult, why, and how to fit it into your life. I work where creative culture, learning and business meet. Since 2021 I have led MOME Open, the adult education arm of Moholy-Nagy University of Art and Design in Budapest.')
+r('Arról írok és beszélek, mit érdemes felnőttként tanulni, miért, és hogyan fér bele az életünkbe. Az üzlet, a kreatív kultúra és a tanulás metszetében dolgozom, 2021 óta a Moholy-Nagy Művészeti Egyetem felnőttképzését, a MOME Opent vezetem.', 'I write and speak about what is worth learning as an adult, why, and how to fit it into your life. I work where business, creative culture and learning meet. Since 2021 I have led MOME Open, the adult education arm of Moholy-Nagy University of Art and Design in Budapest.')
 r('Előadásra hívnál?', 'Invite me to speak')
 r('<a class="link" href="#cikkek">Elolvasom a cikkeket</a>', '<a class="link" href="#eloadasok">See the topics</a>')
 r('Gosztonyi Csaba portréja sárga kör előtt. Balról egy összegubancolt vonal fut mögé, jobbról színes formák jönnek ki belőle.',
@@ -73,7 +73,7 @@ r('<h3>Hatásbiznisz</h3><p>Mi a közös egy jó reklámban, egy színdarabban �
 r('Az előadás hossza 15 perctől 45 percig a rendezvényhez igazodik. Kerekasztalt és színpadi beszélgetést is vezetek: <a href="https://csabagosztonyi.com/moderator/">moderátori oldalam</a>.', 'Talks run from 15 to 45 minutes, to suit your event. I also host panels and on-stage interviews. See my <a href="https://csabagosztonyi.com/moderator/?lang=en">moderator page</a>.')
 
 # interviews
-r('<h2>Engem is kérdeztek</h2>', '<h2>Interviews with me</h2>\n <p>All of them are in Hungarian.</p>')
+r('<h2>Cikkek rólam</h2>', '<h2>Articles about me</h2>\n <p>Most of them are in Hungarian.</p>')
 r('<h3>Karrier bungee jumping</h3><p>Miért hagyja ott valaki felnőttként a megszokott közegét, és hogyan lehet egy képzésből új munkakör? Dojcsák Dániel kérdezett.</p><small>Podcast, 45 perc, 2026. május</small>',
   '<h3>Career bungee jumping</h3><p>Why do people walk away from a familiar world as adults, and how can a course turn into a new job? Hosted by Dániel Dojcsák.</p><small>Podcast, 45 min, May 2026</small>')
 r('<h3>„Ez nem életkor kérdése, sőt, pont életmentő dolog”</h3><p>Kik ülnek be felnőttként egy tanfolyamra, és miért bánják meg kevesen? Bőhm Kornél kérdezett.</p><small>Podcast, 32 perc, 2026. május</small>',
@@ -86,6 +86,20 @@ r('<h3>Elakadtak a magyar dolgozók az értékek és a valóság között</h3><p
   '<h3>Hungarian employees are stuck between values and reality</h3><p>Where do companies get stuck, and how can design thinking help?</p><small>Interview, September 2026</small>')
 r('<h3>„A kíváncsiság a valódi motor”</h3><p>Rövid interjú a THE SHIFT konferencia előtt a jövőálló gondolkodásról.</p><small>Cikk és videó, 2026. február</small>',
   '<h3>“Curiosity is the real engine”</h3><p>A short interview on future-ready thinking, ahead of the conference THE SHIFT.</p><small>Article and video, February 2026</small>')
+
+r('<h3 class="regi">Régebbről</h3>', '<h3 class="regi">From earlier years</h3>')
+r('<a href="https://www.forbes.hu/uzlet/szabadszinesz-startup-hiventures/" target="_blank" rel="noopener"><span>Forbes</span><h3>Startupot indított a Jászai Mari-díjból</h3><p>Így indult a Lengyel Tamással közös startupunk, a Szabadszínész. A céget azóta lezártuk.</p><small>Cikk, 2019. május</small></a>',
+  '<a href="https://www.forbes.hu/uzlet/szabadszinesz-startup-hiventures/" target="_blank" rel="noopener"><span>Forbes Hungary</span><h3>A start-up paid for by an acting award</h3><p>How Tamás Lengyel and I launched Szabadszínész, a marketplace for actors. We have since closed the company.</p><small>Article, May 2019</small></a>')
+r('<a href="https://mmonline.hu/cikk/biznisztarsak-interju-gosztonyi-csabaval-es-lengyel-tamassal/" target="_blank" rel="noopener"><span>Marketing&amp;Media</span><h3>Biznisztársak</h3><p>Honnan jött az ötlet, miből élne meg egy színészeknek szóló piactér, és hogyan osztjuk el a munkát?</p><small>Interjú, 2019. március</small></a>',
+  '<a href="https://mmonline.hu/cikk/biznisztarsak-interju-gosztonyi-csabaval-es-lengyel-tamassal/" target="_blank" rel="noopener"><span>Marketing&amp;Media</span><h3>Business partners</h3><p>Where did the idea come from, how would a marketplace for actors make money, and who does what?</p><small>Interview, March 2019</small></a>')
+r('<a href="https://www.penzcentrum.hu/karrier/20200428/mar-a-szineszek-is-home-office-bol-dolgoznak-igy-szabadultak-ra-az-internetre-1094210" target="_blank" rel="noopener"><span>Pénzcentrum</span><h3>Már a színészek is home office-ból dolgoznak</h3><p>A járvány alatt elindítottuk az ART Peep SHOW-t, ahol a színészek pénzt kerestek az otthon készített felvételeikkel.</p><small>Cikk, 2020. április</small></a>',
+  '<a href="https://www.penzcentrum.hu/karrier/20200428/mar-a-szineszek-is-home-office-bol-dolgoznak-igy-szabadultak-ra-az-internetre-1094210" target="_blank" rel="noopener"><span>Pénzcentrum</span><h3>Now even actors work from home</h3><p>During the pandemic we started ART Peep SHOW, where actors earned money with what they filmed at home.</p><small>Article, April 2020</small></a>')
+r('<a href="https://kreativ.hu/cikk/minden-kreativ30-as-cikk-egy-helyen#:~:text=Gosztonyi%20Csaba%20%282000%2D2002%29" target="_blank" rel="noopener"><span>Kreatív</span><h3>Vakmerőség</h3><p>Huszonhat évesen lettem a Kreatív főszerkesztője. A lap harmincadik születésnapjára írtam meg, mi maradt meg ebből.</p><small>Saját írás, 2023. január</small></a>',
+  '<a href="https://www.media-marketing.com/en/news/24th-golden-drum-proudly-presents-two-new-members-of-the-hall-of-fame/" target="_blank" rel="noopener"><span>Media Marketing</span><h3>Two new members of the Hall of Fame</h3><p>On my years with the Golden Drum advertising festival and its road shows in Hungary.</p><small>Article in English, July 2017</small></a>')
+r('<a href="https://kreativ.hu/cikk/a_szineszkedes_megtizszerezte_a_munkakedvemet" target="_blank" rel="noopener"><span>Kreatív</span><h3>A színészkedés megtízszerezte a munkakedvemet</h3><p>Hogyan fér össze a színészet egy reklámügynökség vezetésével?</p><small>Cikk, 2018. május</small></a>',
+  '<a href="https://kreativ.hu/cikk/a_szineszkedes_megtizszerezte_a_munkakedvemet" target="_blank" rel="noopener"><span>Kreatív</span><h3>“Acting made me ten times keener to work”</h3><p>How do you combine acting with running an advertising agency?</p><small>Article, May 2018</small></a>')
+r('<a href="https://web.archive.org/web/20190721030840/https://filmkultura.hu/?q=cikkek/arcok/gosztonyi_csaba" target="_blank" rel="noopener"><span>Filmkultúra</span><h3>Színész és reklámszakember</h3><p>Miért nem mentem el annak idején a színművészeti felvételijére, és hogyan lettem harminc fölött mégis színész? Klacsán Csaba kérdezett.</p><small>Interjú, 2019. február, archív példány</small></a>',
+  '<a href="https://web.archive.org/web/20190721030840/https://filmkultura.hu/?q=cikkek/arcok/gosztonyi_csaba" target="_blank" rel="noopener"><span>Filmkultúra</span><h3>Actor and adman</h3><p>Why I skipped the drama school audition back then, and how I became an actor in my thirties after all. Interview by Csaba Klacsán.</p><small>Interview, February 2019, archived copy</small></a>')
 
 # podcast
 r('alt="A Design Your Self podcast stúdiója"', 'alt="The studio of the Design Your Self podcast"')
@@ -100,16 +114,16 @@ r('Az összes adás', 'All episodes')
 # about
 r('<h2>Rólam</h2>', '<h2>About me</h2>')
 r('Három területen dolgoztam eddig, és az érdekel, mit tanulhatnak egymástól.', 'I’ve worked in three fields so far, and I’m interested in what they can learn from each other.')
+r('<dt>Üzlet</dt><dd>A Kreatív szaklap főszerkesztője voltam, aztán saját reklámügynökséget vezettem, és Lengyel Tamással startupot alapítottam, a Szabadszínészt.</dd>',
+  '<dt>Business</dt><dd>I was editor-in-chief of the trade magazine Kreatív, then ran my own advertising agency, and founded a start-up, Szabadszínész, with the actor Tamás Lengyel.</dd>')
 r('<dt>Kreatív kultúra</dt><dd>Közel húsz éve színészként is dolgozom, és 2002 óta a Golden Drum nemzetközi reklámfesztivál magyar nagykövete vagyok.</dd>',
   '<dt>Creative culture</dt><dd>I’ve been working as an actor for nearly twenty years, and I’ve been the Hungarian ambassador of the Golden Drum international advertising festival since 2002.</dd>')
-r('<dt>Tanulás</dt><dd>2021 óta a MOME Opent vezetem, a Moholy-Nagy Művészeti Egyetem felnőttképzését. Magyar szakos bölcsész és tanár vagyok.</dd>',
-  '<dt>Learning</dt><dd>Since 2021 I have led MOME Open, the adult education arm of Moholy-Nagy University of Art and Design. I have a degree in Hungarian language and literature and a teaching qualification.</dd>')
-r('<dt>Üzlet</dt><dd>A Kreatív szaklap főszerkesztője voltam, aztán reklámügynökséget vezettem, és társalapítója lettem egy startupnak, a Szabadszínésznek.</dd>',
-  '<dt>Business</dt><dd>I was editor-in-chief of the trade magazine Kreatív, then ran an advertising agency and co-founded a start-up, Szabadszínész.</dd>')
+r('<dt>Tanulás</dt><dd>2021 óta a MOME Opent vezetem, a Moholy-Nagy Művészeti Egyetem felnőttképzését. Bölcsész végzettségem van, és úgy látom, ez ma egyre többet ér, mert szemléletet ad.</dd>',
+  '<dt>Learning</dt><dd>Since 2021 I have led MOME Open, the adult education arm of Moholy-Nagy University of Art and Design. My degree is in the humanities, and I think that counts for more and more today, because it gives you a way of looking at things.</dd>')
 r('Ez a saját oldalam. Amit itt és a Substacken írok, az az én véleményem, nem az egyetemé.', 'This is my own site. What I write here and on Substack is my opinion, not the university’s.')
-r('Három egymásra tett forma: a sárga kör a kreatív kultúra, a piros négyzet az üzlet, a kék háromszög a tanulás. Ahol mindhárom fedi egymást, az áll: itt dolgozom.', 'Three overlapping shapes: a yellow circle for creative culture, a red square for business and a blue triangle for learning. Where all three meet, it says: I work here.')
-r('y="186">Kreatív</tspan>', 'y="186">Creative</tspan>'); r('y="217">kultúra</tspan>', 'y="217">culture</tspan>')
-r('fill="#fff">Üzlet</text>', 'fill="#fff">Business</text>'); r('fill="#fff">Tanulás</text>', 'fill="#fff">Learning</text>')
+r('Három egymásra tett forma: a sárga kör az üzlet, a piros négyzet a kreatív kultúra, a kék háromszög a tanulás. Ahol mindhárom fedi egymást, az áll: itt dolgozom.', 'Three overlapping shapes: a yellow circle for business, a red square for creative culture and a blue triangle for learning. Where all three meet, it says: I work here.')
+r('y="158">Kreatív</tspan>', 'y="158">Creative</tspan>'); r('y="189">kultúra</tspan>', 'y="189">culture</tspan>')
+r('fill="#0B2545">Üzlet</text>', 'fill="#0B2545">Business</text>'); r('fill="#fff">Tanulás</text>', 'fill="#fff">Learning</text>')
 r('y="256">Itt</tspan>', 'y="256">I work</tspan>'); r('y="283">dolgozom</tspan>', 'y="283">here</tspan>')
 
 # contact and footer
