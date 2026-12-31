@@ -88,8 +88,8 @@ h1{font-size:clamp(38px,5vw,66px);line-height:1.08}
 <section id="top"><div class="in">
  <div>
   <h1>Jövőszorongásból kreatív energia: tanulással.</h1>
-  <p class="lead">Gosztonyi Csaba vagyok. Nemcsak dolgozom a felnőttképzésben, hiszek is benne, mert szerintem ez a jövő kulcsa. Arról írok és beszélek, miért és mit érdemes felnőttként tanulni, hogyan fér bele az életünkbe, és megéri-e.</p>
-  <p>A kreatív kultúra, a tanulás és az üzlet metszetében dolgozom. 2021 óta a Moholy-Nagy Művészeti Egyetem felnőttképzését, a MOME Opent építem.</p>
+  <p class="lead">Gosztonyi Csaba vagyok, felnőttképzéssel foglalkozom, mert fontosnak tartom. Arról írok és beszélek, mit érdemes felnőttként tanulni, miért, és hogyan fér bele az életünkbe.</p>
+  <p>A kreatív kultúra, a tanulás és az üzlet metszetében dolgozom. 2021 óta a Moholy-Nagy Művészeti Egyetem felnőttképzését, a MOME Opent vezetem.</p>
   <div class="go"><a class="btn" href="#felkeres">Előadásra hívnál?</a><a class="link" href="#cikkek">Elolvasom a cikkeket</a></div>
  </div>
  <svg class="scene" viewBox="0 0 664 560" role="img" aria-label="Gosztonyi Csaba portréja sárga kör előtt. Balról egy összegubancolt vonal fut mögé, jobbról színes formák jönnek ki belőle.">
@@ -104,58 +104,35 @@ h1{font-size:clamp(38px,5vw,66px);line-height:1.08}
 </div></section>
 
 <style>
-#kerdesek{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));color:#fff}
-#kerdesek a{display:block;color:inherit;text-decoration:none;position:relative;overflow:hidden;padding:clamp(28px,3vw,44px) clamp(20px,2.4vw,36px) 120px;min-height:340px}
-#kerdesek h2{font-size:clamp(34px,3.3vw,48px);margin-bottom:14px}
-#kerdesek a:hover h2{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.14em}
-#kerdesek :focus-visible{outline-color:#fff;outline-offset:-6px}
-#kerdesek p{font-size:clamp(18px,1.35vw,20px);line-height:1.45;max-width:24em}
-#kerdesek i{position:absolute;right:-1px;bottom:-1px;width:96px;height:96px}
-@media(max-width:1000px){#kerdesek{grid-template-columns:repeat(2,minmax(0,1fr))}#kerdesek a{min-height:290px}}
-@media(max-width:560px){#kerdesek{grid-template-columns:minmax(0,1fr)}#kerdesek a{min-height:0;padding-bottom:84px}#kerdesek i{width:68px;height:68px}}
-</style>
-<section id="kerdesek" aria-label="Négy kérdés a felnőttkori tanulásról">
- <a href="#miert" style="background:var(--navy)"><h2>Miért?</h2><p>Mi visz rá valakit negyven vagy ötven fölött, hogy megint kezdő legyen?</p><i style="background:var(--yellow);border-radius:100% 0 0 0"></i></a>
- <a href="#mit" style="background:var(--blue)"><h2>Mit?</h2><p>Melyik tudás lesz használható öt év múlva is?</p><i style="background:var(--navy)"></i></a>
- <a href="#hogyan" style="background:var(--yellow);color:var(--navy)"><h2>Hogyan?</h2><p>Mikor fér bele a hetünkbe, és hol lehet nyugodtan hibázni?</p><i style="background:var(--redshape);border-radius:50%"></i></a>
- <a href="#megeri" style="background:var(--red)"><h2>Megéri?</h2><p>Mit kapunk vissza a pénzünkért és az időnkért, és ki fizesse?</p><i style="background:var(--paper);clip-path:polygon(100% 0,100% 100%,0 100%)"></i></a>
-</section>
-
-<style>
 #eloadasok{background:var(--blue);color:#fff}
-#eloadasok .in{display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:start}
-#eloadasok figure{margin:clamp(24px,3vw,40px) 0 0;position:relative}
+#eloadasok .in{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.2fr);gap:clamp(32px,5vw,76px);align-items:start}
+#eloadasok figure{margin:clamp(24px,3vw,40px) 0 0}
 #eloadasok img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:0 0 50% 0}
-#eloadasok article{display:grid;grid-template-columns:118px minmax(0,1fr);gap:0 24px;padding:26px 0;border-top:1px solid #ffffff59}
-#eloadasok article:last-of-type{border-bottom:1px solid #ffffff59}
-#eloadasok h3{font-size:clamp(23px,2.1vw,30px);margin-bottom:10px}
-#eloadasok article b{font:600 20px/1.5 Poppins,sans-serif;color:var(--yellow)}
-#eloadasok article p+p{margin-top:10px;font-size:15.5px;color:#DCE7FF}
-#eloadasok ul{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:7px;font-weight:600}
-#eloadasok ul::before{content:attr(aria-label);font-size:15.5px;font-weight:400;color:#DCE7FF}
-#eloadasok .fo{background:var(--yellow);color:var(--navy);padding:clamp(24px,2.6vw,38px);margin-top:clamp(24px,3vw,40px);position:relative;overflow:hidden}
-#eloadasok .fo h3{font-size:clamp(28px,2.7vw,40px)}
-#eloadasok .fo p+p{margin-top:14px;padding-right:84px;font-size:15.5px;font-weight:600}
-#eloadasok .fo i{position:absolute;right:0;bottom:0;width:76px;height:76px;background:var(--redshape);border-radius:100% 0 0 0}
-#eloadasok .more{margin-top:26px}
+.temak{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,3vw,44px) 36px}
+.temak article{border-top:2px solid #fff;padding-top:18px}
+.temak h3{font-size:clamp(22px,1.9vw,27px);line-height:1.2;margin-bottom:10px}
+#eloadasok .more{margin-top:clamp(30px,3vw,44px)}
 #eloadasok :focus-visible{outline-color:var(--yellow)}
-@media(max-width:820px){#eloadasok .in{grid-template-columns:minmax(0,1fr)}#eloadasok img{aspect-ratio:4/3;object-position:50% 12%}}
-@media(max-width:560px){#eloadasok article{grid-template-columns:minmax(0,1fr);gap:6px}}
+@media(max-width:900px){#eloadasok .in{grid-template-columns:minmax(0,1fr)}#eloadasok img{aspect-ratio:4/3;object-position:50% 12%}}
+@media(max-width:620px){.temak{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="eloadasok" class="band"><div class="in">
- <div><h2>Miről hívhatsz beszélni?</h2><figure><img src="img/szinpad.webp" width="670" height="724" loading="lazy" alt="Gosztonyi Csaba mikrofonnal a kezében, vetítővászon előtt"></figure>
-  <div class="fo"><h3>A hatásbizniszben utazom</h3><p>Valaki egyszer azt mondta, hogy az életem addig három James Bond-film volt. Dolgoztam szállodai portásként, főszerkesztőként, reklámosként, színészként és startupalapítóként, és mindenhol ugyanaz érdekelt: mi hat az emberekre. Minden történetet addig viszek, ahol már nem rólam szól, hanem arról, aki hallgatja.</p><p>Kreatív csapatoknak, ügynökségi és céges elvonulásokra. 45 perc előadás és 15 perc beszélgetés.</p><i></i></div></div>
+ <div><h2>Miről hívhatsz beszélni?</h2><figure><img src="img/szinpad.webp" width="670" height="724" loading="lazy" alt="Gosztonyi Csaba mikrofonnal a kezében, vetítővászon előtt"></figure></div>
  <div>
-  <article id="miert"><b>Miért?</b><div><h3>A karrier mászóka, nem létra</h3><p>A mászókán oldalra és lefelé is el lehet indulni, és onnan is van út följebb. Kívülről minden pályaváltásom éles kanyarnak látszott, belülről egyik sem volt drámai. Arról beszélek, mi visz rá valakit a váltásra, mitől fél közben, és miért téved szinte mindig, amikor azt hiszi, hogy már késő.</p><p>Pályaváltóknak, HR‑eseknek, szélesebb közönségnek</p><ul aria-label="További témák"><li>Az újrakezdés döntés, nem válság</li><li>A generáció, amelyiknek nincs iskolája: tanulás ötven fölött</li></ul></div></article>
-  <article id="mit"><b>Mit?</b><div><h3>Mit tanuljunk, ha nem tudjuk, mi jön?</h3><p>A munkaadók arra számítanak, hogy a munkához kellő alapkészségek 40%-a öt éven belül megváltozik (<a href="https://www.weforum.org/publications/the-future-of-jobs-report-2027" target="_blank" rel="noopener">WEF, 2026</a>). Melyik tudás marad akkor is használható, ha közben átalakul a szakmánk, és mit tud ehhez hozzátenni a designgondolkodás?</p><p>Cégvezetőknek, HR‑eseknek, szakmai konferenciákra</p><ul aria-label="További témák"><li>A kreativitás mint túlélési képesség</li><li>Honnan lesz senior, ha nem lesz junior?</li></ul></div></article>
-  <article id="hogyan"><b>Hogyan?</b><div><h3>Miért nincs a cégeknél próba?</h3><p>Egy színész hetekig hibázhat, mielőtt közönség elé áll. Egy vezető élesben tanul. Mindkét oldalt ismerem, és arról beszélek, mit lehet átvenni a színházból.</p><p>Vezetőknek, csapatoknak</p><ul aria-label="További témák"><li>Miért nem úgy tanulunk felnőttként, mint az iskolában?</li><li>A képzés pénteken véget ért. Mi változik hétfőn?</li></ul></div></article>
-  <article id="megeri"><b>Megéri?</b><div><h3>Mikor térül meg a tanulás?</h3><p>A drága és a túlárazott nem ugyanaz: egy képzés kerülhet sokba úgy is, hogy megéri az árát. Arról beszélek, mikor nyer a tanulással az ember, mikor a cége, és mikor megy el rá hiába a pénz.</p><p>Cégvezetőknek, HR‑eseknek, oktatási rendezvényekre</p><ul aria-label="További témák"><li>Melyik tanfolyamról beszélnélek le?</li><li>Mennyibe kerül egy ingyenes tanfolyam?</li></ul></div></article>
+  <div class="temak">
+   <article><h3>A karrier mászóka, nem létra</h3><p>Oldalra és lefelé is el lehet indulni rajta. A folyamatos megújulásról beszélek: mi visz rá valakit a váltásra, mitől fél közben, és mi segít talpon maradni.</p></article>
+   <article><h3>Mit tanuljunk, ha nem tudjuk, mi jön?</h3><p>A munkaadók arra számítanak, hogy a munkához kellő alapkészségek 40%-a öt éven belül megváltozik (<a href="https://www.weforum.org/publications/the-future-of-jobs-report-2027" target="_blank" rel="noopener">WEF, 2026</a>). Melyik tudás marad akkor is használható, és min tanul meg dolgozni a kezdő, ha a feladatait az AI végzi?</p></article>
+   <article><h3>Miért nincs a cégeknél próba?</h3><p>A színész hetekig hibázhat, mielőtt közönség elé áll, és minden próbán kap visszajelzést. Mit vehetnek át ebből a vezetők és a csapatok?</p></article>
+   <article><h3>Mit tud a casting, amit az állásinterjú nem?</h3><p>A castingon mindenki ugyanazt a jelenetet kapja, és el is játssza. A kutatások szerint a munkapróba és az azonos kérdéssor jobban jelzi, ki válik be, mint a kötetlen beszélgetés (<a href="https://pubmed.ncbi.nlm.nih.gov/34968080/" target="_blank" rel="noopener">Sackett és mtsai, 2022</a>). Mit kezdhet ezzel egy cég?</p></article>
+   <article><h3>A generáció, amelyiknek nincs iskolája</h3><p>Hol tanulhat tovább, aki elmúlt ötven, és mit nyer ezzel ő maga, a cége és a fiatalabb kollégái?</p></article>
+   <article><h3>Hatásbiznisz</h3><p>Mi a közös egy jó reklámban, egy színdarabban és egy tanfolyamban? Mindhárom hatni akar az emberekre. Mitől sikerül, és mitől nem?</p></article>
+  </div>
   <p class="more">Az előadás hossza 15 perctől 45 percig a rendezvényhez igazodik. Kerekasztalt és színpadi beszélgetést is vezetek: <a href="https://csabagosztonyi.com/moderator/">moderátori oldalam</a>.</p>
  </div>
 </div></section>
 
 <style>
-#cikkek .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 56px;align-items:end;margin-bottom:clamp(28px,4vw,52px)}
+#cikkek h2{margin-bottom:clamp(26px,3.4vw,44px)}
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 32px}
 .cards a{display:block;text-decoration:none}
 .cards img{width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--rule)}
@@ -163,10 +140,10 @@ h1{font-size:clamp(38px,5vw,66px);line-height:1.08}
 .cards a:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.16em}
 .cards p{color:var(--soft);font-size:16px}
 #cikkek .go{margin-top:clamp(32px,4vw,52px)}
-@media(max-width:820px){#cikkek .top,.cards{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:820px){.cards{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="cikkek" class="band"><div class="in">
- <div class="top"><h2>Ki fizesse, és megéri-e?</h2><p>Az első három cikkem erről szól: mit érdemes a saját pénzünkből tanulni, mikor éri meg a cégnek, és mikor az államnak.</p></div>
+ <h2>Cikkeim</h2>
  <div class="cards">
   <a href="https://gosztonyicsaba.substack.com/p/fizessuk-e-magunk-a-felnottkepzest" target="_blank" rel="noopener"><img src="img/cikk-mi.webp" width="960" height="540" loading="lazy" alt=""><h3>Fizessük-e magunk a felnőttképzést?</h3><p>Mit érdemes a saját pénzünkből tanulni, és mit fizessen inkább a cég vagy az állam?</p></a>
   <a href="https://gosztonyicsaba.substack.com/p/fizesse-e-a-ceg-a-felnottkepzest" target="_blank" rel="noopener"><img src="img/cikk-ceg.webp" width="960" height="540" loading="lazy" alt=""><h3>Fizesse-e a cég a felnőttképzést?</h3><p>Kinek éri meg, ki marad ki belőle, és elég-e csak szaktudást tanítani?</p></a>
@@ -233,8 +210,8 @@ h1{font-size:clamp(38px,5vw,66px);line-height:1.08}
 #rolam p{margin-top:18px;color:#E4E9F1}
 #rolam dl{margin:26px 0 8px;display:grid;gap:20px}
 #rolam dt{display:flex;align-items:center;gap:12px;font:600 20px/1.3 Poppins,sans-serif}
-#rolam dt::before{content:"";width:16px;height:16px;border-radius:50%;background:var(--c);flex:none}
-#rolam dd{margin:6px 0 0 28px;color:#E4E9F1;max-width:56ch}
+#rolam dt::before{content:"";width:20px;height:20px;background:var(--c);clip-path:var(--f);flex:none}
+#rolam dd{margin:6px 0 0 32px;color:#E4E9F1;max-width:56ch}
 #rolam svg{width:100%;max-width:560px;height:auto;margin-inline:auto}
 #rolam text{font:600 25px Poppins,sans-serif;text-anchor:middle}
 #rolam .own{font-size:15.5px;color:#B9C4D6}
@@ -244,22 +221,26 @@ h1{font-size:clamp(38px,5vw,66px);line-height:1.08}
 <section id="rolam" class="band"><div class="in">
  <div>
   <h2>Rólam</h2>
-  <p>Három világot ismerek belülről, és az érdekel, mit tanulhatnak egymástól.</p>
+  <p>Három területen dolgoztam eddig, és az érdekel, mit tanulhatnak egymástól.</p>
   <dl>
-   <div style="--c:var(--yellow)"><dt>Kreatív kultúra</dt><dd>Közel húsz éve színészként is dolgozom, és 2002 óta a Golden Drum nemzetközi reklámfesztivál magyar nagykövete vagyok.</dd></div>
-   <div style="--c:#3D7BF0"><dt>Tanulás</dt><dd>2021 óta a MOME Opent vezetem, a Moholy-Nagy Művészeti Egyetem felnőttképzését. Magyar szakos bölcsész és tanár vagyok.</dd></div>
-   <div style="--c:var(--redshape)"><dt>Üzlet</dt><dd>A Kreatív szaklap főszerkesztője voltam, aztán reklámügynökséget vezettem, és társalapítója lettem egy startupnak, a Szabadszínésznek.</dd></div>
+   <div style="--c:var(--yellow);--f:circle(50%)"><dt>Kreatív kultúra</dt><dd>Közel húsz éve színészként is dolgozom, és 2002 óta a Golden Drum nemzetközi reklámfesztivál magyar nagykövete vagyok.</dd></div>
+   <div style="--c:#3D7BF0;--f:polygon(50% 0,100% 100%,0 100%)"><dt>Tanulás</dt><dd>2021 óta a MOME Opent vezetem, a Moholy-Nagy Művészeti Egyetem felnőttképzését. Magyar szakos bölcsész és tanár vagyok.</dd></div>
+   <div style="--c:var(--redshape);--f:inset(1px)"><dt>Üzlet</dt><dd>A Kreatív szaklap főszerkesztője voltam, aztán reklámügynökséget vezettem, és társalapítója lettem egy startupnak, a Szabadszínésznek.</dd></div>
   </dl>
-  <p>Ha nem lenne túl nagy szó, azt mondanám, hogy a felnőttképzés evangélistája szeretnék lenni.</p>
   <p class="own">Ez a saját oldalam. Amit itt és a Substacken írok, az az én véleményem, nem az egyetemé.</p>
  </div>
- <svg viewBox="0 0 600 560" role="img" aria-label="Három egymásba érő kör: kreatív kultúra, üzlet és tanulás. A közös metszetükben az áll: itt dolgozom.">
-  <defs><clipPath id="ka"><circle cx="200" cy="200" r="178"/></clipPath><clipPath id="kb"><circle cx="400" cy="200" r="178"/></clipPath><clipPath id="kab" clip-path="url(#ka)"><circle cx="400" cy="200" r="178"/></clipPath></defs>
-  <circle cx="200" cy="200" r="178" fill="#F6C32C"/><circle cx="400" cy="200" r="178" fill="#E63B2E"/><circle cx="300" cy="372" r="178" fill="#0E4FC4"/>
-  <g fill="#0B2545"><circle cx="400" cy="200" r="178" clip-path="url(#ka)"/><circle cx="300" cy="372" r="178" clip-path="url(#ka)"/><circle cx="300" cy="372" r="178" clip-path="url(#kb)"/></g>
-  <circle cx="300" cy="372" r="178" fill="#F8F4EA" clip-path="url(#kab)"/>
-  <text fill="#0B2545"><tspan x="118" y="172">Kreatív</tspan><tspan x="118" y="203">kultúra</tspan></text><text x="486" y="188" fill="#fff">Üzlet</text><text x="300" y="474" fill="#fff">Tanulás</text>
-  <text fill="#0B2545" style="font-size:21px"><tspan x="300" y="254">Itt</tspan><tspan x="300" y="280">dolgozom</tspan></text>
+ <svg viewBox="14 36 584 528" role="img" aria-label="Három egymásra tett forma: a sárga kör a kreatív kultúra, a piros négyzet az üzlet, a kék háromszög a tanulás. Ahol mindhárom fedi egymást, az áll: itt dolgozom.">
+  <defs>
+   <clipPath id="kc"><circle cx="222" cy="212" r="168"/></clipPath><clipPath id="ks"><rect x="238" y="58" width="300" height="300" transform="rotate(7 388 208)"/></clipPath><clipPath id="kcs" clip-path="url(#kc)"><rect x="238" y="58" width="300" height="300" transform="rotate(7 388 208)"/></clipPath>
+   <pattern id="m1" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="22" height="22" fill="#E63B2E"/><rect width="11" height="22" fill="#F6C32C"/></pattern>
+   <pattern id="m2" width="26" height="26" patternUnits="userSpaceOnUse"><rect width="26" height="26" fill="#0E4FC4"/><circle cx="13" cy="13" r="7" fill="#F6C32C"/></pattern>
+   <pattern id="m3" width="20" height="20" patternUnits="userSpaceOnUse"><rect width="20" height="20" fill="#0E4FC4"/><rect width="20" height="9" fill="#E63B2E"/></pattern>
+  </defs>
+  <g fill="#0E4FC4"><path d="M306 104 590 556H22z"/></g><g fill="#E63B2E"><rect x="238" y="58" width="300" height="300" transform="rotate(7 388 208)"/></g><g fill="#F6C32C"><circle cx="222" cy="212" r="168"/></g>
+  <g fill="url(#m1)" clip-path="url(#kc)"><rect x="238" y="58" width="300" height="300" transform="rotate(7 388 208)"/></g><g fill="url(#m2)" clip-path="url(#kc)"><path d="M306 104 590 556H22z"/></g><g fill="url(#m3)" clip-path="url(#ks)"><path d="M306 104 590 556H22z"/></g>
+  <g fill="#F8F4EA" clip-path="url(#kcs)"><path d="M306 104 590 556H22z"/></g>
+  <text fill="#0B2545"><tspan x="138" y="186">Kreatív</tspan><tspan x="138" y="217">kultúra</tspan></text><text x="464" y="170" fill="#fff">Üzlet</text><text x="306" y="492" fill="#fff">Tanulás</text>
+  <text fill="#0B2545" style="font-size:22px" transform="rotate(-6 302 262)"><tspan x="302" y="256">Itt</tspan><tspan x="302" y="283">dolgozom</tspan></text>
  </svg>
 </div></section>
 
