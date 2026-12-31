@@ -40,7 +40,7 @@ r('<a class="lang" href="/adult-learning/" hreflang="en" lang="en">English</a>',
 
 # opening
 r('<h1>Jövőszorongásból kreatív energia: tanulással.</h1>', '<h1>Turn future anxiety into creative energy: learn.</h1>')
-r('Gosztonyi Csaba vagyok, felnőttképzéssel foglalkozom. Úgy gondolom, hogy a bizonytalanságból folyamatos tanulással és képzéssel lehet eljutni a magabiztosságig, és 2027-ben ennél nincs fontosabb.',
+r('Gosztonyi Csaba vagyok, felnőttképzéssel foglalkozom. Úgy gondolom, hogy a bizonytalanságból folyamatos tanulással és képzéssel lehet eljutni a magabiztosságig, és <span class="nb">2027-ben</span> ennél nincs fontosabb.',
   'I’m Csaba Gosztonyi, and I work in adult education. I think the way from uncertainty to confidence is to keep learning and training, and in 2027 nothing matters more.')
 r('Arról írok és beszélek, mit érdemes felnőttként tanulni, miért, és hogyan fér bele az életünkbe. Az üzlet, a kreatív kultúra és a tanulás metszetében dolgozom, 2021 óta a Moholy-Nagy Művészeti Egyetem felnőttképzését, a MOME Opent vezetem.', 'I write and speak about what is worth learning as an adult, why, and how to fit it into your life. I work where business, creative culture and learning meet. Since 2021 I have led MOME Open, the adult education arm of Moholy-Nagy University of Art and Design in Budapest.')
 r('Előadásra hívnál?', 'Invite me to speak')

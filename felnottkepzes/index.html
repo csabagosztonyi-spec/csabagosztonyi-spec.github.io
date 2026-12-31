@@ -70,11 +70,13 @@ h1{font-size:clamp(38px,5vw,66px);line-height:1.08}
 .lead+p{margin-top:14px;color:var(--soft)}
 .go{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center;margin-top:32px}
 #top .in>div{padding-bottom:clamp(36px,4vw,64px)}
-.scene{width:100%;height:auto;align-self:end}
+.scene{width:100%;height:auto;align-self:end;overflow:visible}
+.nb{white-space:nowrap}
 @media(max-width:820px){
  #top .in{grid-template-columns:minmax(0,1fr);gap:0}
  .scene{max-width:520px;margin-inline:auto}
 }
+@media(max-width:900px){header .in{column-gap:18px}nav{gap:0 17px}}
 @media(max-width:700px){nav{order:3;width:100%;margin:0}}
 @media(max-width:520px){nav{gap:0 14px}nav a,.lang{font-size:15px}nav .wide{display:none}}
 </style>
@@ -88,18 +90,17 @@ h1{font-size:clamp(38px,5vw,66px);line-height:1.08}
 <section id="top"><div class="in">
  <div>
   <h1>Jövőszorongásból kreatív energia: tanulással.</h1>
-  <p class="lead">Gosztonyi Csaba vagyok, felnőttképzéssel foglalkozom. Úgy gondolom, hogy a bizonytalanságból folyamatos tanulással és képzéssel lehet eljutni a magabiztosságig, és 2027-ben ennél nincs fontosabb.</p>
+  <p class="lead">Gosztonyi Csaba vagyok, felnőttképzéssel foglalkozom. Úgy gondolom, hogy a bizonytalanságból folyamatos tanulással és képzéssel lehet eljutni a magabiztosságig, és <span class="nb">2027-ben</span> ennél nincs fontosabb.</p>
   <p>Arról írok és beszélek, mit érdemes felnőttként tanulni, miért, és hogyan fér bele az életünkbe. Az üzlet, a kreatív kultúra és a tanulás metszetében dolgozom, 2021 óta a Moholy-Nagy Művészeti Egyetem felnőttképzését, a MOME Opent vezetem.</p>
   <div class="go"><a class="btn" href="#felkeres">Előadásra hívnál?</a><a class="link" href="#cikkek">Elolvasom a cikkeket</a></div>
  </div>
- <svg class="scene" viewBox="0 0 664 560" role="img" aria-label="Gosztonyi Csaba portréja sárga kör előtt. Balról egy összegubancolt vonal fut mögé, jobbról színes formák jönnek ki belőle.">
-  <g transform="translate(-18,196) scale(1.18)"><path d="M158,200 Q-17,207 66,131 Q148,55 145,94 Q142,133 99,172 Q56,211 97,132 Q137,52 82,52 Q28,52 57,138 Q85,224 121,164 Q156,104 89,92 Q23,79 75,128 Q126,177 86,147 Q45,117 64,76 Q82,35 123,117 Q164,199 104,181 Q44,163 53,104 Q62,44 107,60 Q152,76 73,144 Q-5,212 83,158 Q171,104 131,79 Q91,54 104,140 Q116,225 150,155 Q184,85 117,58 Q50,32 102,103 Q155,175 158,177 Q162,180 87,114 Q11,47 113,87 Q214,127 125,162 Q37,198 87,136 Q137,74 146,88 Q155,102 101,164 Q47,226 109,143 Q171,60 160,51 Q149,42 108,128 Q67,213 123,182 Q180,151 99,93 Q19,34 67,117 Q115,201 125,173 Q134,145 66,102 Q-2,58 114,90 Q230,122 167,172 Q105,221 76,136 Q47,51 129,103 Q210,156 130,185 Q50,213 109,134 Q168,55 153,70 Q235,205 300,200" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <circle cx="330" cy="292" r="196" fill="#F6C32C"/>
-  <g transform="translate(496,56)"><rect width="84" height="84" x="84" fill="#0B2545"/><circle cx="42" cy="42" r="42" fill="#E63B2E"/><path d="M84 84h84v84a84 84 0 0 1-84-84z" fill="#0E4FC4"/><path d="M168 168v84H84a84 84 0 0 1 84-84z" fill="#F6C32C"/></g>
-  <g transform="translate(580,224)"><path d="M0 0h84v84z" fill="#0B2545"/><circle cx="42" cy="126" r="42" fill="#E63B2E"/></g>
-  <g transform="translate(580,392)"><rect width="84" height="84" fill="#0E4FC4"/><circle cx="42" cy="42" r="22" fill="#F8F4EA"/><path d="M0 84h84a84 84 0 0 1-84 84z" fill="#F6C32C"/></g>
-  <path d="M470 476H580" fill="none" stroke="#111" stroke-width="3.6"/>
-  <image href="img/csaba.webp" x="150" y="112" width="360" height="448"/>
+ <svg class="scene" viewBox="0 0 640 690" role="img" aria-label="Gosztonyi Csaba portréja sárga kör előtt. Balról egy összegubancolt vonal fut mögé, jobbról színes formák jönnek ki belőle.">
+  <g transform="translate(-44,322) scale(1.28)"><path d="M158,200 Q-17,207 66,131 Q148,55 145,94 Q142,133 99,172 Q56,211 97,132 Q137,52 82,52 Q28,52 57,138 Q85,224 121,164 Q156,104 89,92 Q23,79 75,128 Q126,177 86,147 Q45,117 64,76 Q82,35 123,117 Q164,199 104,181 Q44,163 53,104 Q62,44 107,60 Q152,76 73,144 Q-5,212 83,158 Q171,104 131,79 Q91,54 104,140 Q116,225 150,155 Q184,85 117,58 Q50,32 102,103 Q155,175 158,177 Q162,180 87,114 Q11,47 113,87 Q214,127 125,162 Q37,198 87,136 Q137,74 146,88 Q155,102 101,164 Q47,226 109,143 Q171,60 160,51 Q149,42 108,128 Q67,213 123,182 Q180,151 99,93 Q19,34 67,117 Q115,201 125,173 Q134,145 66,102 Q-2,58 114,90 Q230,122 167,172 Q105,221 76,136 Q47,51 129,103 Q210,156 130,185 Q50,213 109,134 Q168,55 153,70 Q235,205 300,200" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <circle cx="334" cy="342" r="212" fill="#F6C32C"/>
+  <path d="M500 594H544" fill="none" stroke="#111" stroke-width="3.8"/>
+  <circle cx="496" cy="66" r="48" fill="#E63B2E"/>
+  <g transform="translate(544,18)"><path d="M0 0h96v96H0z" fill="#0B2545"/><path d="M0 96h96v96a96 96 0 0 1-96-96z" fill="#0E4FC4"/><path d="M96 192v96H0a96 96 0 0 1 96-96z" fill="#F6C32C"/><path d="M0 192h96v96z" fill="#0B2545"/><circle cx="48" cy="336" r="48" fill="#E63B2E"/><path d="M0 384h96a96 96 0 0 1-96 96z" fill="#0B2545"/><path d="M0 480h96v96H0z" fill="#0E4FC4"/><circle cx="48" cy="528" r="25" fill="#F8F4EA"/><path d="M0 576h96a96 96 0 0 1-96 96z" fill="#F6C32C"/></g>
+  <image href="img/csaba.webp" x="114" y="143" width="440" height="547"/>
  </svg>
 </div></section>
 
@@ -113,7 +114,7 @@ h1{font-size:clamp(38px,5vw,66px);line-height:1.08}
 .temak h3{font-size:clamp(22px,1.9vw,27px);line-height:1.2;margin-bottom:10px}
 #eloadasok .more{margin-top:clamp(30px,3vw,44px)}
 #eloadasok :focus-visible{outline-color:var(--yellow)}
-@media(max-width:900px){#eloadasok .in{grid-template-columns:minmax(0,1fr)}#eloadasok img{aspect-ratio:4/3;object-position:50% 12%}}
+@media(max-width:900px){#eloadasok .in{grid-template-columns:minmax(0,1fr)}#eloadasok img{max-width:670px;aspect-ratio:4/3;object-position:50% 12%}}
 @media(max-width:620px){.temak{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="eloadasok" class="band"><div class="in">
@@ -189,8 +190,8 @@ h1{font-size:clamp(38px,5vw,66px);line-height:1.08}
 </div></section>
 
 <style>
-#podcast .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
-#podcast img{width:100%;max-width:560px;aspect-ratio:4/3;object-fit:cover;border-radius:0 50% 0 0}
+#podcast .in{display:grid;grid-template-columns:minmax(0,480px) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+#podcast img{width:100%;max-width:480px;aspect-ratio:4/3;object-fit:cover;border-radius:0 50% 0 0}
 #podcast .in p{margin-top:18px}
 #podcast ul{list-style:none;margin:26px 0 0;padding:0;border-top:1px solid var(--rule)}
 #podcast li{border-bottom:1px solid var(--rule)}
