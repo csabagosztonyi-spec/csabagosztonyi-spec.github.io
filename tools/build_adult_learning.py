@@ -66,8 +66,8 @@ r('Feliratkozom a Substacken</a><p>Ingyenesen olvasható.</p>', 'Read me on Subs
 # talks
 r('<h2>Miről hívhatsz beszélni?</h2>', '<h2>What I can speak about</h2>')
 r('alt="Gosztonyi Csaba mikrofonnal a kezében, vetítővászon előtt"', 'alt="Csaba Gosztonyi holding a microphone in front of a projection screen"')
-r('<b>Miért?</b><div><h3>Újra kezdőnek lenni</h3><p>Kívülről minden pályaváltásom éles kanyarnak látszott, belülről egyik sem volt drámai. Arról beszélek, mi visz rá valakit az újrakezdésre, mitől fél közben, és miért téved szinte mindig, amikor azt hiszi, hogy már késő.</p><p>Pályaváltóknak, HR‑eseknek, szélesebb közönségnek</p>',
-  '<b>Why?</b><div><h3>Being a beginner again</h3><p>From the outside, every one of my career changes looked like a sharp turn. From the inside, none of them were dramatic. I talk about what makes people start over, what scares them, and why the feeling that it’s too late is almost always wrong.</p><p>For career changers, HR teams and general audiences</p>')
+r('<b>Miért?</b><div><h3>A karrier mászóka, nem létra</h3><p>A mászókán oldalra és lefelé is el lehet indulni, és onnan is van út följebb. Kívülről minden pályaváltásom éles kanyarnak látszott, belülről egyik sem volt drámai. Arról beszélek, mi visz rá valakit a váltásra, mitől fél közben, és miért téved szinte mindig, amikor azt hiszi, hogy már késő.</p><p>Pályaváltóknak, HR‑eseknek, szélesebb közönségnek</p>',
+  '<b>Why?</b><div><h3>A career is a jungle gym, not a ladder</h3><p>On a jungle gym you can move sideways or even down and still find a way up. From the outside, every one of my career changes looked like a sharp turn. From the inside, none of them were dramatic. I talk about what makes people change direction, what scares them, and why the feeling that it’s too late is almost always wrong.</p><p>For career changers, HR teams and general audiences</p>')
 r('<b>Mit?</b><div><h3>Mit tanuljunk, ha nem tudjuk, mi jön?</h3><p>A munkaadók arra számítanak, hogy a munkához kellő alapkészségek 40%-a öt éven belül megváltozik (',
   '<b>What?</b><div><h3>What should we learn when we don’t know what’s coming?</h3><p>Employers expect 40% of the core skills people need at work to change within five years (')
 r('). Melyik tudás marad akkor is használható, ha közben átalakul a szakmánk, és mit tud ehhez hozzátenni a designgondolkodás?</p><p>Cégvezetőknek, HR‑eseknek, szakmai konferenciákra</p>',
@@ -76,7 +76,18 @@ r('<b>Hogyan?</b><div><h3>Miért nincs a cégeknél próba?</h3><p>Egy színész
   '<b>How?</b><div><h3>Why don’t companies rehearse?</h3><p>Actors get weeks to make mistakes before they face an audience. Managers learn on the job, in front of everyone. I’ve done both, and I talk about what companies can borrow from the theatre.</p><p>For leaders and teams</p>')
 r('<b>Megéri?</b><div><h3>Mikor térül meg a tanulás?</h3><p>A drága és a túlárazott nem ugyanaz: egy képzés kerülhet sokba úgy is, hogy megéri az árát. Arról beszélek, mikor nyer a tanulással az ember, mikor a cége, és mikor megy el rá hiába a pénz.</p><p>Cégvezetőknek, HR‑eseknek, oktatási rendezvényekre</p>',
   '<b>Worth it?</b><div><h3>When does learning pay off?</h3><p>Expensive and overpriced are not the same thing: a course can cost a lot and still be worth it. I talk about when the person gains from learning, when the employer does, and when the money is wasted.</p><p>For business leaders, HR teams and education events</p>')
-r('Kerekasztalt és színpadi beszélgetést is vezetek: <a href="https://csabagosztonyi.com/moderator/">moderátori oldalam</a>.', 'I also host panels and on-stage interviews. See my <a href="https://csabagosztonyi.com/moderator/?lang=en">moderator page</a>.')
+r('<h3>A hatásbizniszben utazom</h3><p>Valaki egyszer azt mondta, hogy az életem addig három James Bond-film volt. Dolgoztam szállodai portásként, főszerkesztőként, reklámosként, színészként és startupalapítóként, és mindenhol ugyanaz érdekelt: mi hat az emberekre. Minden történetet addig viszek, ahol már nem rólam szól, hanem arról, aki hallgatja.</p><p>Kreatív csapatoknak, ügynökségi és céges elvonulásokra. 45 perc előadás és 15 perc beszélgetés.</p>',
+  '<h3>I’m in the impact business</h3><p>Someone once told me that my life up to then had been three James Bond films. I’ve worked as a hotel porter, an editor-in-chief, an adman, an actor and a start-up founder, and one thing has interested me in every job: what moves people. I take each story to the point where it’s no longer about me but about the person listening.</p><p>For creative teams, agency and company retreats. A 45-minute talk and 15 minutes of questions.</p>')
+r('aria-label="További témák"', 'aria-label="More topics"', 4)
+r('<li>Az újrakezdés döntés, nem válság</li>', '<li>Starting over is a decision, not a crisis</li>')
+r('<li>A generáció, amelyiknek nincs iskolája: tanulás ötven fölött</li>', '<li>The generation without a school: learning after fifty</li>')
+r('<li>A kreativitás mint túlélési képesség</li>', '<li>Creativity as a survival skill</li>')
+r('<li>Honnan lesz senior, ha nem lesz junior?</li>', '<li>No juniors today. Where will the seniors come from?</li>')
+r('<li>Miért nem úgy tanulunk felnőttként, mint az iskolában?</li>', '<li>Why don’t adults learn the way we did at school?</li>')
+r('<li>A képzés pénteken véget ért. Mi változik hétfőn?</li>', '<li>The training ended on Friday. What changes on Monday?</li>')
+r('<li>Melyik tanfolyamról beszélnélek le?</li>', '<li>Which course would I talk you out of?</li>')
+r('<li>Mennyibe kerül egy ingyenes tanfolyam?</li>', '<li>What does a free course cost?</li>')
+r('Az előadás hossza 15 perctől 45 percig a rendezvényhez igazodik. Kerekasztalt és színpadi beszélgetést is vezetek: <a href="https://csabagosztonyi.com/moderator/">moderátori oldalam</a>.', 'Talks run from 15 to 45 minutes, to suit your event. I also host panels and on-stage interviews. See my <a href="https://csabagosztonyi.com/moderator/?lang=en">moderator page</a>.')
 
 # interviews
 r('<h2>Engem is kérdeztek</h2>', '<h2>Interviews with me</h2>\n <p>All of them are in Hungarian.</p>')
