@@ -9,10 +9,14 @@
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#F8F4EA">
 <link rel="canonical" href="https://csabagosztonyi.com/felnottkepzes/">
+<link rel="alternate" hreflang="hu" href="https://csabagosztonyi.com/felnottkepzes/">
+<link rel="alternate" hreflang="en" href="https://csabagosztonyi.com/adult-learning/">
+<link rel="alternate" hreflang="x-default" href="https://csabagosztonyi.com/adult-learning/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Gosztonyi Csaba">
 <meta property="og:locale" content="hu_HU">
+<meta property="og:locale:alternate" content="en_GB">
 <meta property="og:url" content="https://csabagosztonyi.com/felnottkepzes/">
 <meta property="og:title" content="Gosztonyi Csaba – felnőttképzés, cikkek, előadások">
 <meta property="og:description" content="Cikkek és előadások arról, mit, miért és hogyan tanuljunk felnőttként.">
@@ -55,7 +59,8 @@ img{height:auto}
 header{padding:20px var(--gap)}
 header .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 28px}
 header strong{font:700 19px/1.2 Poppins,sans-serif;letter-spacing:-.01em}
-nav{display:flex;flex-wrap:wrap;gap:0 24px}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;margin-left:auto}
+.lang{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:600}
 nav a{display:inline-flex;align-items:center;min-height:44px;font-size:16px;text-decoration:none}
 nav a:hover{text-decoration:underline}
 #top{padding:clamp(12px,2vw,28px) var(--gap) 0;overflow:hidden}
@@ -70,11 +75,13 @@ h1{font-size:clamp(38px,5vw,66px);line-height:1.08}
  #top .in{grid-template-columns:minmax(0,1fr);gap:0}
  .scene{max-width:520px;margin-inline:auto}
 }
-@media(max-width:520px){nav{gap:0 14px}nav a{font-size:15px}}
+@media(max-width:700px){nav{order:3;width:100%;margin:0}}
+@media(max-width:520px){nav{gap:0 14px}nav a,.lang{font-size:15px}}
 </style>
 <header><div class="in">
  <strong>Gosztonyi Csaba</strong>
  <nav aria-label="Főmenü"><a href="#cikkek">Cikkek</a><a href="#eloadasok">Előadások</a><a href="#podcast">Podcast</a><a href="#rolam">Rólam</a><a href="#felkeres">Felkérés</a></nav>
+ <a class="lang" href="/adult-learning/" hreflang="en" lang="en">English</a>
 </div></header>
 
 <main>
