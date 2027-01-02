@@ -14,7 +14,7 @@ const format = link => {
     return ['TikTok','https://www.tiktok.com/player/v1/'+u.pathname.split('/').pop()+'?autoplay=1&rel=0'];
   if(u.hostname==='vimeo.com'){
     const [,id,hash]=u.pathname.split('/');
-    return ['Vimeo','https://player.vimeo.com/video/'+id+'?'+(hash?'h='+hash+'&':'')+'autoplay=1&playsinline=1&dnt=1'];
+    return ['Vimeo','https://player.vimeo.com/video/'+id+'?'+(hash?'h='+hash+'&':'')+'autoplay=1&playsinline=1&dnt=1&title=0&byline=0&portrait=0'];
   }
 };
 let instagramScript;
@@ -45,7 +45,7 @@ entries.forEach(link=>{
     if(evt.metaKey||evt.ctrlKey||evt.shiftKey||evt.altKey)return;
     evt.preventDefault();
     const [platform,url] = format(link);
-    const title = (link.classList.contains('clip')&&link.querySelector('b')?.textContent) || link.closest('article')?.querySelector('h3')?.textContent || link.querySelector('b')?.textContent || 'Showreel · 2017';
+    const title = (link.classList.contains('clip')&&link.querySelector('b')?.textContent) || link.closest('article')?.querySelector('h3')?.textContent || link.querySelector('b')?.textContent || 'Showreel';
     caption.textContent=title;
     external.href=link.href;
     external.textContent=platform==='TikTok'?(document.documentElement.lang==='hu'?'Megnyitás a TikTokon ↗':'Watch on TikTok ↗'):platform==='Instagram'?(document.documentElement.lang==='hu'?'Megnyitás az Instagramon ↗':'Watch on Instagram ↗'):platform+' ↗';
