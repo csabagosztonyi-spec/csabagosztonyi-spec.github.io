@@ -2,14 +2,9 @@
 
 /* Hero: tagline under the name, colour portrait on a dark backdrop */
 #top .tagline{font:italic clamp(19px,1.65vw,28px)/1.3 Georgia,serif;color:#e7deca;margin:-.35em 0 1.5em;max-width:21em;text-wrap:balance}
-@media(min-width:761px){
- #top img.photo.headColour{object-fit:contain;object-position:right center}
-}
 @media(max-width:760px){
  #top{min-height:690px}
  #top .tagline{font-size:16px;margin:-.25em 0 1.05em}
- #top img.photo[class*="head"]{height:calc(100% - 380px)}
- #top img.photo.headColour{object-fit:contain;object-position:50% 0}
 }
 
 /* Section rhythm */
@@ -65,8 +60,6 @@
 .contactLinks a:not(.imdb):not(.port){color:var(--gold);border-bottom:1px solid;padding:6px 0}
 footer{font-size:14px}
 /* Fade the bottom of the colour portrait so the cut at the shirt does not show */
-#top img.photo.headColour{-webkit-mask-image:linear-gradient(90deg,transparent,#000 16%),linear-gradient(#000 78%,transparent);mask-image:linear-gradient(90deg,transparent,#000 16%),linear-gradient(#000 78%,transparent);-webkit-mask-composite:source-in;mask-composite:intersect}
-@media(max-width:760px){#top img.photo.headColour{-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent),linear-gradient(#000 75%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent),linear-gradient(#000 75%,transparent)}}
 
 /* Two types: click-through photo carousels */
 #profile .carousel{position:relative;margin:0 0 1.6rem}
