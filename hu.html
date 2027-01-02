@@ -24,13 +24,13 @@
 <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 
 <link rel="preload" as="image" href="hero-faces.jpg" fetchpriority="high">
-<link rel="stylesheet" href="base.css?v=20261217p"><link rel="stylesheet" href="cinema.css?v=20261217p"><link rel="stylesheet" href="site.css?v=20270102h"><link rel="stylesheet" href="theme.css?v=20261217t">
+<link rel="stylesheet" href="base.css?v=20261217p"><link rel="stylesheet" href="cinema.css?v=20261217p"><link rel="stylesheet" href="site.css?v=20270102i"><link rel="stylesheet" href="theme.css?v=20261217t">
 <main>
 <header><a class="logo" href="#top" aria-label="Gosztonyi Csaba" data-en-label="Csaba Gosztonyi" data-hu-label="Gosztonyi Csaba">G<span>C</span></a>
 <nav id="nav"><a href="#video" data-hu="Jelenetek" data-en="Scenes">Jelenetek</a><a href="#casting">Casting</a><a href="#photos" data-hu="Fotók" data-en="Photos">Fotók</a><a href="#works" data-hu="Szerepek" data-en="Credits">Szerepek</a><a href="#profile" data-hu="Szereptípusok" data-en="Profile">Szereptípusok</a><a href="#approach" data-hu="Megközelítés" data-en="Approach">Megközelítés</a><a href="#stage" data-hu="Színház" data-en="Theatre">Színház</a><a href="#contact" data-hu="Kapcsolat" data-en="Contact">Kapcsolat</a></nav>
 <div class="langs"><button aria-pressed="false" lang="hu">HU</button><i></i><button aria-pressed="true" lang="en">EN</button></div><button id="menu" aria-label="Menü" data-en-label="Menu" data-hu-label="Menü" aria-controls="nav" aria-expanded="false"></button></header>
 <div id="top">
-<video class="photo headVid on" data-src="hero-faces.mp4?v=6" data-small="hero-faces-s.mp4?v=6" poster="hero-faces.jpg" muted loop playsinline preload="none" aria-label="Gosztonyi Csaba különböző szerepekben" data-en-label="Csaba Gosztonyi in different roles" data-hu-label="Gosztonyi Csaba különböző szerepekben"></video>
+<video class="photo headVid on" data-src="hero-faces.mp4?v=7" data-small="hero-faces-s.mp4?v=7" poster="hero-faces.jpg" muted loop playsinline preload="none" aria-label="Gosztonyi Csaba különböző szerepekben" data-en-label="Csaba Gosztonyi in different roles" data-hu-label="Gosztonyi Csaba különböző szerepekben"></video>
 <div class="intro"><div class="eyeline"><i></i><span data-hu="Színész" data-en="Hungarian actor">Színész</span> <em>/</em> <span data-hu="Budapest · Belgrád" data-en="Budapest · Belgrade">Budapest · Belgrád</span></div>
 <h1>Gosztonyi<br>Csaba</h1>
 <p class="tagline" data-hu="Aki kézben tartja a helyzetet. És aki már nem." data-en="The man in charge. The man coming apart.">Aki kézben tartja a helyzetet. És aki már nem.</p>
@@ -148,16 +148,36 @@
 const all=s=>[...document.querySelectorAll(s)],tabs=all('.filters button'),langs=all('.langs button');
 let cat=0,en=true;
 const calm=matchMedia('(prefers-reduced-motion: reduce)'),faces=document.querySelector('#top video.photo'),hold=document.getElementById('motionSwitch');
-let paused=calm.matches||!!navigator.connection?.saveData,inView=true;
-// Hero: the faces film runs in an endless loop while it is on screen. If the browser refuses to start it, the play button shows.
+let paused=calm.matches||!!navigator.connection?.saveData,inView=true,blocked=false;
+// Hero: the faces film runs in an endless loop while it is on screen. Some browsers refuse to start any video by themselves
+// (Safari in Low Power Mode): then stills from the film change on their own, and the first click or key anywhere starts the film.
 function run(){
- const live=!paused&&inView&&!document.hidden&&!document.getElementById('player').open;
- hold.hidden=false;hold.classList.toggle('still',paused);
- hold.setAttribute('aria-label',en?(paused?'Play':'Pause'):(paused?'Lejátszás':'Szünet'));
- if(live){ready();faces.play().catch(e=>{if(e.name==='NotAllowedError'){paused=true;run()}})}else faces.pause();
+ const live=!paused&&inView&&!document.hidden&&!document.getElementById('player').open,idle=paused||blocked;
+ hold.hidden=false;hold.classList.toggle('still',idle);
+ hold.setAttribute('aria-label',en?(idle?'Play':'Pause'):(idle?'Lejátszás':'Szünet'));
+ if(live){ready();faces.play().then(()=>{if(blocked){blocked=false;run()}},e=>{if(e.name==='NotAllowedError'&&!blocked){blocked=true;run()}})}else faces.pause();
+ stills(live&&blocked);
 }
 function ready(){if(!faces.getAttribute('src')){faces.src=matchMedia('(max-width:760px)').matches?faces.dataset.small:faces.dataset.src;faces.preload='auto'}}
-hold.onclick=()=>{paused=!paused;run()};
+const still=Object.assign(document.createElement('canvas'),{className:'photo headVid on',width:760,height:760}),face=i=>Object.assign(new Image,{src:'faces/'+String(i%37+1).padStart(2,0)+'.webp?v=7'});
+let turn=0,shot=1;
+function stills(on){
+ if(!blocked)still.remove();
+ if(!on){clearTimeout(turn);turn=0}else if(!turn)turn=setTimeout(next,2200);
+}
+async function next(){
+ const t=turn,im=face(shot),x=still.getContext('2d');
+ try{await im.decode()}catch{}
+ if(t!==turn)return;
+ if(im.naturalWidth){
+  if(!still.isConnected)faces.after(still);
+  for(let k=1;k<=12&&t===turn;k++){x.globalAlpha=k/12;x.drawImage(im,0,0,760,760);await new Promise(requestAnimationFrame)}
+  if(t!==turn)return;
+ }
+ face(++shot);turn=setTimeout(next,2200);
+}
+for(const k of ['pointerup','click','keydown'])addEventListener(k,e=>{if(blocked&&!hold.contains(e.target))run()},true);
+hold.onclick=()=>{if(!blocked||paused)paused=!paused;run()};
 calm.addEventListener('change',()=>{paused=calm.matches;run()});
 document.addEventListener('visibilitychange',run);
 new MutationObserver(run).observe(document.getElementById('player'),{attributes:true,attributeFilter:['open']});
