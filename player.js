@@ -67,4 +67,4 @@ entries.forEach(link=>{
 });
 cinema.querySelector('button').onclick=()=>cinema.close();
 cinema.addEventListener('click',e=>{if(e.target===cinema)cinema.close()});
-cinema.addEventListener('close',()=>screenBox.replaceChildren());
+cinema.addEventListener('close',()=>{if(!cinema.open)screenBox.replaceChildren()});
